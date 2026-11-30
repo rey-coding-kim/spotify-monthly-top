@@ -1,5 +1,5 @@
 {
- "last_play": "2026-11-30T01:55:20Z",
+ "last_play": "2026-11-30T12:01:46Z",
  "months": [
   {
    "month": "2026-11",
@@ -15,18 +15,26 @@
     {
      "id": "1OKkG3vxEuBBwLw1gCqdNW",
      "plays": 6,
-     "name": "Dsco",
-     "artists": "Sweet Trip",
      "album": "Velocity: Design: Comfort.",
-     "image": "https://i.scdn.co/image/ab67616d00001e022aa34d5906e01231eff70f82"
+     "artists": "Sweet Trip",
+     "image": "https://i.scdn.co/image/ab67616d00001e022aa34d5906e01231eff70f82",
+     "name": "Dsco"
     },
     {
      "id": "2kRX6bqqSWcTltduLIWo8c",
-     "plays": 3,
+     "plays": 5,
      "name": "ストラトキャスター・シーサイド '22",
      "artists": "Suspended 4th",
      "album": "Travel The Galaxy",
      "image": "https://i.scdn.co/image/ab67616d00001e0227f439b44ae2d30077e2459a"
+    },
+    {
+     "id": "0qNo1ESxfogTbOfMG3yyMD",
+     "plays": 3,
+     "name": "アイラブ言う",
+     "artists": "Wasureranneyo",
+     "album": "いまも忘れらんねえよ。 (DISC 1)",
+     "image": "https://i.scdn.co/image/ab67616d00001e0208079747a37994a09c2aaa72"
     },
     {
      "id": "1WsNJUSlzdWlmVple6k3u5",
@@ -53,36 +61,28 @@
      "name": "BABY ANGEL"
     },
     {
-     "id": "0qNo1ESxfogTbOfMG3yyMD",
+     "id": "2ZwxmkNgy1pVTiEgSiAlNb",
      "plays": 2,
-     "name": "アイラブ言う",
-     "artists": "Wasureranneyo",
-     "album": "いまも忘れらんねえよ。 (DISC 1)",
-     "image": "https://i.scdn.co/image/ab67616d00001e0208079747a37994a09c2aaa72"
+     "name": "DADA",
+     "artists": "RADWIMPS",
+     "album": "DADA",
+     "image": "https://i.scdn.co/image/ab67616d00001e0291e0762dbdb6120202551922"
     },
     {
-     "id": "6JMyA4nS7cmWFPByBvc4R5",
+     "id": "0jPt8zNHeeCWoPuttIqBqL",
      "plays": 2,
-     "name": "Engine",
-     "artists": "kimseungjoo",
-     "album": "Shonen Manga vol 0.1",
-     "image": "https://i.scdn.co/image/ab67616d00001e02551cc7430bc079e4de73fa16"
+     "name": "ストラトキャスター・シーサイド",
+     "artists": "Suspended 4th",
+     "album": "GIANTSTAMP",
+     "image": "https://i.scdn.co/image/ab67616d00001e02203b2de5eb437fe9d7e17e2f"
     },
     {
-     "id": "73Taq2eukbOokEubXU5Sl6",
+     "id": "1NZdN1ETjAwStzE8dK0cyH",
      "plays": 2,
-     "name": "LOVE (Variation 2)",
-     "artists": "Lia Ouyang Rusli",
-     "album": "Happyend (Original Motion Picture Soundtrack)",
-     "image": "https://i.scdn.co/image/ab67616d00001e026dbe6f174cabca7f8bb31a8a"
-    },
-    {
-     "id": "6atVS7UZBxoyJkkteM62u5",
-     "plays": 2,
-     "name": "Clarity",
-     "artists": "John Mayer",
-     "album": "Heavier Things",
-     "image": "https://i.scdn.co/image/ab67616d00001e025ce3a30ee6d86659603a9536"
+     "name": "電波通信",
+     "artists": "Tokyo Incidents",
+     "album": "スポーツ",
+     "image": "https://i.scdn.co/image/ab67616d00001e0291cd8b2000926390b414d14d"
     }
    ]
   }
