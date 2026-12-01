@@ -1,6 +1,91 @@
 {
- "last_play": "2026-11-30T12:01:46Z",
+ "last_play": "2026-12-01T05:02:10Z",
  "months": [
+  {
+   "month": "2026-12",
+   "tracks": [
+    {
+     "id": "7ophvrIUAHSbf0uCEb5TzB",
+     "plays": 3,
+     "name": "Extinction",
+     "artists": "THORNAPPLE",
+     "album": "Animal",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4"
+    },
+    {
+     "id": "3OEhcaHabVo4Oc2fdMb6DO",
+     "plays": 2,
+     "name": "Party",
+     "artists": "Troye Sivan",
+     "album": "She’s the Best",
+     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2"
+    },
+    {
+     "id": "3ZMpKzsU3bakjUerwkKkIU",
+     "plays": 1,
+     "name": "Format#1",
+     "artists": "NPU",
+     "album": "Root",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b91a2dd146140281ad91e172"
+    },
+    {
+     "id": "3fuyYaLhZ2RoP9eWpvfP1H",
+     "plays": 1,
+     "name": "A New Kind Of Love - Demo",
+     "artists": "Frou Frou, Imogen Heap, Guy Sigsworth",
+     "album": "A New Kind Of Love (Demo)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d5f3de2d6bacdfe22f1f0d52"
+    },
+    {
+     "id": "6sH7kPWltg8cTBIylZ0jgS",
+     "plays": 1,
+     "name": "Dive Baby, Dive",
+     "artists": "Glen Check",
+     "album": "Bleach",
+     "image": "https://i.scdn.co/image/ab67616d00001e022e9f9d19b9d4747de6520c9a"
+    },
+    {
+     "id": "0mkTJiNVXXfaCRiGtd0Okc",
+     "plays": 1,
+     "name": "Shade",
+     "artists": "Broken Valentine",
+     "album": "Shade",
+     "image": "https://i.scdn.co/image/ab67616d00001e02368a3c00a2736a7ffe2c8931"
+    },
+    {
+     "id": "0An32aDKsF10F4rGUysb5Z",
+     "plays": 1,
+     "name": "Dazed & Confused",
+     "artists": "Glen Check",
+     "album": "Bleach",
+     "image": "https://i.scdn.co/image/ab67616d00001e022e9f9d19b9d4747de6520c9a"
+    },
+    {
+     "id": "4ceXU11FfeiQ47B4cX28gB",
+     "plays": 1,
+     "name": "NO PAIN",
+     "artists": "Silica Gel",
+     "album": "POWER ANDRE 99",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c0e82bd1db784c147b8cbe31"
+    },
+    {
+     "id": "4SG7d0R0SEqbYN3XWZklWZ",
+     "plays": 1,
+     "name": "Pop",
+     "artists": "ILLIT",
+     "album": "BREAK EVEN",
+     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
+    },
+    {
+     "id": "5bcJwBywjaz78KTf374PCb",
+     "plays": 1,
+     "name": "Pang",
+     "artists": "Caroline Polachek",
+     "album": "Pang",
+     "image": "https://i.scdn.co/image/ab67616d00001e02bd87b166ce7b295e477a64c0"
+    }
+   ]
+  },
   {
    "month": "2026-11",
    "tracks": [
