@@ -7,82 +7,82 @@
     {
      "id": "7ophvrIUAHSbf0uCEb5TzB",
      "plays": 4,
-     "name": "Extinction",
-     "artists": "THORNAPPLE",
      "album": "Animal",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4"
+     "artists": "THORNAPPLE",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4",
+     "name": "Extinction"
     },
     {
      "id": "3OEhcaHabVo4Oc2fdMb6DO",
      "plays": 3,
-     "name": "Party",
-     "artists": "Troye Sivan",
      "album": "She’s the Best",
-     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2"
+     "artists": "Troye Sivan",
+     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2",
+     "name": "Party"
     },
     {
      "id": "0FkaSDPSLyOHFsFAWsB6ef",
      "plays": 2,
-     "name": "KoK",
-     "artists": "HYUKOH, Yu Su",
      "album": "KoK",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d3245b98f740e988e01aebe0"
+     "artists": "HYUKOH, Yu Su",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d3245b98f740e988e01aebe0",
+     "name": "KoK"
     },
     {
      "id": "4SG7d0R0SEqbYN3XWZklWZ",
      "plays": 2,
-     "name": "Pop",
-     "artists": "ILLIT",
      "album": "BREAK EVEN",
-     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
+     "artists": "ILLIT",
+     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582",
+     "name": "Pop"
     },
     {
      "id": "1a19jsjG2DvbN1fVJonKUU",
      "plays": 2,
-     "name": "Beaches",
-     "artists": "beabadoobee",
      "album": "This Is How Tomorrow Moves",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+     "artists": "beabadoobee",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
+     "name": "Beaches"
     },
     {
      "id": "4MBxYOetGDZUDJ02zHDMkW",
      "plays": 1,
-     "name": "Cloud Cuckoo Land",
-     "artists": "JUNGWOO",
      "album": "Cloud Cuckoo Land",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
+     "artists": "JUNGWOO",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
+     "name": "Cloud Cuckoo Land"
     },
     {
      "id": "1rEa59P5yEal5cp1h7kl2e",
      "plays": 1,
-     "name": "404 (New Era)",
-     "artists": "KiiiKiii",
      "album": "Delulu Pack",
-     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3"
+     "artists": "KiiiKiii",
+     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3",
+     "name": "404 (New Era)"
     },
     {
      "id": "0qWoOHqTirzo59FQ9eoECH",
      "plays": 1,
-     "name": "All I Did Was Dream of You (feat. The Marías)",
-     "artists": "beabadoobee, The Marías",
      "album": "All I Did Was Dream of You (feat. The Marías)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e0cd9495603ed7f6b4867494"
+     "artists": "beabadoobee, The Marías",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e0cd9495603ed7f6b4867494",
+     "name": "All I Did Was Dream of You (feat. The Marías)"
     },
     {
      "id": "5sA3i6SGkILMiZW6Fhx4wv",
      "plays": 1,
-     "name": "the way things go",
-     "artists": "beabadoobee",
      "album": "the way things go",
-     "image": "https://i.scdn.co/image/ab67616d00001e029c835164f2d56dae7ee8a402"
+     "artists": "beabadoobee",
+     "image": "https://i.scdn.co/image/ab67616d00001e029c835164f2d56dae7ee8a402",
+     "name": "the way things go"
     },
     {
      "id": "0OpC8hRrbsh24taKOsQBEX",
      "plays": 1,
-     "name": "Real Man",
-     "artists": "beabadoobee",
      "album": "This Is How Tomorrow Moves",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+     "artists": "beabadoobee",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
+     "name": "Real Man"
     }
    ]
   },
@@ -90,84 +90,1104 @@
    "month": "2026-11",
    "tracks": [
     {
-     "id": "3O9fksBS42NeGNc8kz16fn",
-     "plays": 11,
-     "album": "Purple",
-     "artists": "TOUCHED",
-     "image": "https://i.scdn.co/image/ab67616d00001e024484057587cd41df4b033cf7",
-     "name": "Love is Dangerous"
+     "id": "2cSF030ZTJovjx7l31pxub",
+     "plays": 16,
+     "album": "Lovers",
+     "artists": "JAURIM",
+     "image": "https://i.scdn.co/image/ab67616d00001e02926942e7b359da99a49750d8",
+     "name": "Damn! I've been living like this"
     },
     {
-     "id": "1OKkG3vxEuBBwLw1gCqdNW",
-     "plays": 6,
-     "album": "Velocity: Design: Comfort.",
-     "artists": "Sweet Trip",
-     "image": "https://i.scdn.co/image/ab67616d00001e022aa34d5906e01231eff70f82",
-     "name": "Dsco"
-    },
-    {
-     "id": "2kRX6bqqSWcTltduLIWo8c",
-     "plays": 5,
-     "album": "Travel The Galaxy",
-     "artists": "Suspended 4th",
-     "image": "https://i.scdn.co/image/ab67616d00001e0227f439b44ae2d30077e2459a",
-     "name": "ストラトキャスター・シーサイド '22"
-    },
-    {
-     "id": "0qNo1ESxfogTbOfMG3yyMD",
-     "plays": 3,
-     "album": "いまも忘れらんねえよ。 (DISC 1)",
-     "artists": "Wasureranneyo",
-     "image": "https://i.scdn.co/image/ab67616d00001e0208079747a37994a09c2aaa72",
-     "name": "アイラブ言う"
-    },
-    {
-     "id": "1WsNJUSlzdWlmVple6k3u5",
-     "plays": 3,
-     "album": "閃光少女",
-     "artists": "Tokyo Incidents",
-     "image": "https://i.scdn.co/image/ab67616d00001e0253b1f98207e7c416305cf8fe",
-     "name": "閃光少女"
+     "id": "1tzce9prdmxYbPwDSfYV1g",
+     "plays": 16,
+     "album": "マジカルシンドローム",
+     "artists": "yama",
+     "image": "https://i.scdn.co/image/ab67616d00001e02cecea6d1cc3b277fdec3e59d",
+     "name": "マジカルシンドローム"
     },
     {
      "id": "75VHHdiO17QjbS9lDmB2LV",
-     "plays": 3,
+     "plays": 13,
      "album": "Lovers",
      "artists": "hathaw9y",
      "image": "https://i.scdn.co/image/ab67616d00001e0264b3cfb7e5f5a672dd15a2a1",
      "name": "Drive Into Your Heart"
     },
     {
-     "id": "7JXoLRWkHwObCvM7jpPcjL",
+     "id": "579uHOz2E7JtV3YNNOwJqu",
+     "plays": 13,
+     "album": "A Call from My Dream",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
+     "name": "Beep-Boop, Beep-Boop"
+    },
+    {
+     "id": "2aQdJLbJifR8QFNvtyaxj8",
+     "plays": 10,
+     "album": "OMOIDE IN MY HEAD 1 ～BEST & B-SIDES～",
+     "artists": "Number Girl",
+     "image": "https://i.scdn.co/image/ab67616d00001e020e8f8f5edbbf6302c48a1d6d",
+     "name": "OMOIDE IN MY HEAD"
+    },
+    {
+     "id": "3O9fksBS42NeGNc8kz16fn",
+     "plays": 10,
+     "album": "Purple",
+     "artists": "TOUCHED",
+     "image": "https://i.scdn.co/image/ab67616d00001e024484057587cd41df4b033cf7",
+     "name": "Love is Dangerous"
+    },
+    {
+     "id": "1KPS1MHPrq9uPklJX8Q4XW",
+     "plays": 10,
+     "album": "Number 1 Angel",
+     "artists": "Charli xcx",
+     "image": "https://i.scdn.co/image/ab67616d00001e023107626c80c093c70f903206",
+     "name": "ILY2"
+    },
+    {
+     "id": "1CEGmOUxYznZKvh9pcP13R",
+     "plays": 9,
+     "album": "Recovering",
+     "artists": "KIRARA, gongwon",
+     "image": "https://i.scdn.co/image/ab67616d00001e025e76253014da991392d000c7",
+     "name": "Recovering 2"
+    },
+    {
+     "id": "1D7A7DCIGc5FOecwhvdpKl",
+     "plays": 9,
+     "album": "Recovering",
+     "artists": "KIRARA, gongwon",
+     "image": "https://i.scdn.co/image/ab67616d00001e025e76253014da991392d000c7",
+     "name": "Recovering 1"
+    },
+    {
+     "id": "6ZRzcyx079LfWFFtBUaGLp",
+     "plays": 9,
+     "album": "the green planet (Feat. J-Tong)",
+     "artists": "northfacegawd, J-Tong",
+     "image": "https://i.scdn.co/image/ab67616d00001e0210c7c5043c7060630c688e84",
+     "name": "the green planet (Feat. J-Tong)"
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "tracks": [
+    {
+     "id": "70cHKK8bHAfJrOGVnfRG9J",
+     "plays": 24,
+     "album": "PRIMA",
+     "artists": "ADÉLA",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ac9d5d5263e9f03802d6864c",
+     "name": "Nicole Kidman"
+    },
+    {
+     "id": "75VHHdiO17QjbS9lDmB2LV",
+     "plays": 20,
+     "album": "Lovers",
+     "artists": "hathaw9y",
+     "image": "https://i.scdn.co/image/ab67616d00001e0264b3cfb7e5f5a672dd15a2a1",
+     "name": "Drive Into Your Heart"
+    },
+    {
+     "id": "6oTEeofndrgN1q7et4xypc",
+     "plays": 17,
+     "album": "BREAK EVEN",
+     "artists": "ILLIT",
+     "image": "https://i.scdn.co/image/ab67616d00001e02df9518845a9897da168eb9df",
+     "name": "More"
+    },
+    {
+     "id": "0pMoUGdpD8nupNP1mSdZUn",
+     "plays": 15,
+     "album": "BREAK EVEN",
+     "artists": "ILLIT",
+     "image": "https://i.scdn.co/image/ab67616d00001e02df9518845a9897da168eb9df",
+     "name": "You’re Under Arrest"
+    },
+    {
+     "id": "41d2WjuL0ikRKVjxmL7ZFz",
+     "plays": 12,
+     "album": "'PUREFLOW', Pt. 1",
+     "artists": "LE SSERAFIM",
+     "image": "https://i.scdn.co/image/ab67616d00001e023fba33983638fcf9704c965d",
+     "name": "BOOMPALA"
+    },
+    {
+     "id": "3OEhcaHabVo4Oc2fdMb6DO",
+     "plays": 9,
+     "album": "She’s the Best",
+     "artists": "Troye Sivan",
+     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2",
+     "name": "Party"
+    },
+    {
+     "id": "0lWcOHxfnxj1GlVr4zpnyD",
+     "plays": 9,
+     "album": "Pretty Ugly",
+     "artists": "Zara Larsson",
+     "image": "https://i.scdn.co/image/ab67616d00001e02da76813c5a92916e0ac68041",
+     "name": "Pretty Ugly"
+    },
+    {
+     "id": "4SG7d0R0SEqbYN3XWZklWZ",
+     "plays": 9,
+     "album": "BREAK EVEN",
+     "artists": "ILLIT",
+     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582",
+     "name": "Pop"
+    },
+    {
+     "id": "2l54m0S7hek1gDqU2PbhgV",
+     "plays": 8,
+     "album": "Dreamtalk",
+     "artists": "3rd Line Butterfly",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e4dbd385b08ba2afe33c7aa4",
+     "name": "헤어지는 날 바로 오늘 Breaking of the Day, Today"
+    },
+    {
+     "id": "0K4oSclOzQr9R3fEvtATzH",
+     "plays": 8,
+     "album": "Bittersweet",
+     "artists": "lalasweet",
+     "image": "https://i.scdn.co/image/ab67616d00001e02df163f6eaee46017a97d507b",
+     "name": "Sway"
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "tracks": [
+    {
+     "id": "0i4qKfuKJ3juUsEwnJAxk3",
+     "plays": 21,
+     "album": "Kiss All The Time. Disco, Occasionally.",
+     "artists": "Harry Styles",
+     "image": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
+     "name": "Ready, Steady, Go!"
+    },
+    {
+     "id": "4YeDaklVUU0TFSRsgKuO5N",
+     "plays": 16,
+     "album": "Bravo, My Life!",
+     "artists": "SSaW",
+     "image": "https://i.scdn.co/image/ab67616d00001e026fff02bace6ee931f7bad445",
+     "name": "브라보 마이 라이프 (Bravo My Life)"
+    },
+    {
+     "id": "3r4rUQn5I8v0jEiwCs2umI",
+     "plays": 14,
+     "album": "VOL.05",
+     "artists": "Gogohawk",
+     "image": "https://i.scdn.co/image/ab67616d00001e0201c68c61bd29b61b42fb265c",
+     "name": "COMPLEX"
+    },
+    {
+     "id": "0v9L9NsHTis4qyBPG84Khx",
+     "plays": 7,
+     "album": "SPIRIT#2",
+     "artists": "Noridogam",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b4bcd788a54d51171f6058a3",
+     "name": "Shoe Shelf (Bye ver.)"
+    },
+    {
+     "id": "7Kohy4v3KLWfUXlv9N3feB",
+     "plays": 5,
+     "album": "Room For Squares",
+     "artists": "John Mayer",
+     "image": "https://i.scdn.co/image/ab67616d00001e028848d57cbfa7751e028f4dc9",
+     "name": "Neon"
+    },
+    {
+     "id": "5CeL9C3bsoe4yzYS1Qz8cw",
      "plays": 3,
-     "album": "NA-sty",
-     "artists": "NAYEON",
-     "image": "https://i.scdn.co/image/ab67616d00001e020a82f5556a6fe172343d83dc",
-     "name": "BABY ANGEL"
+     "album": "Blur: The Best Of",
+     "artists": "Blur",
+     "image": "https://i.scdn.co/image/ab67616d00001e0234cbf7013afccc7df67fa43f",
+     "name": "Girls & Boys"
     },
     {
-     "id": "2ZwxmkNgy1pVTiEgSiAlNb",
-     "plays": 2,
-     "album": "DADA",
-     "artists": "RADWIMPS",
-     "image": "https://i.scdn.co/image/ab67616d00001e0291e0762dbdb6120202551922",
-     "name": "DADA"
+     "id": "0FkaSDPSLyOHFsFAWsB6ef",
+     "plays": 3,
+     "album": "KoK",
+     "artists": "HYUKOH, Yu Su",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d3245b98f740e988e01aebe0",
+     "name": "KoK"
     },
     {
-     "id": "0jPt8zNHeeCWoPuttIqBqL",
-     "plays": 2,
-     "album": "GIANTSTAMP",
-     "artists": "Suspended 4th",
-     "image": "https://i.scdn.co/image/ab67616d00001e02203b2de5eb437fe9d7e17e2f",
-     "name": "ストラトキャスター・シーサイド"
+     "id": "5hToqzIoAZnCgjPz4p2ELg",
+     "plays": 3,
+     "album": "Gainism",
+     "artists": "Alary-Kansion",
+     "image": "https://i.scdn.co/image/ab67616d00001e023d3192c83b3f622d4f032e52",
+     "name": "Gainism"
     },
     {
-     "id": "1NZdN1ETjAwStzE8dK0cyH",
-     "plays": 2,
-     "album": "スポーツ",
+     "id": "3Xz3KJ4ZsFmiwRcrzuXV3m",
+     "plays": 3,
+     "album": "Mouse",
+     "artists": "Lee go do",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d4aab865cb557b09a360a85e",
+     "name": "Mouse"
+    },
+    {
+     "id": "6tCTCrwG3pTIjYm2o0pnHZ",
+     "plays": 3,
+     "album": "Woo Scribbling Night",
+     "artists": "hathaw9y",
+     "image": "https://i.scdn.co/image/ab67616d00001e02fcf1abbcf6b97965f28d00d9",
+     "name": "Scribble"
+    }
+   ]
+  },
+  {
+   "month": "2026-08",
+   "tracks": [
+    {
+     "id": "3ej05AtQeVvVAjzLhW6Sh1",
+     "plays": 31,
+     "album": "Good Beats, Ruined Life",
+     "artists": "Sultan of the Disco",
+     "image": "https://i.scdn.co/image/ab67616d00001e028d8199d595215af6e172d009",
+     "name": "Good Beats, Ruined Life"
+    },
+    {
+     "id": "6wh8KaxwuFMgRkNdmGFeJw",
+     "plays": 21,
+     "album": "A Tiger's Dream",
+     "artists": "Far East Asian Tigers",
+     "image": "https://i.scdn.co/image/ab67616d00001e02bafaeb1a6524e67858341246",
+     "name": "Petrichor"
+    },
+    {
+     "id": "7aQjPecQdIuNd1sz3KCDhD",
+     "plays": 19,
+     "album": "First Band On The Moon (Remastered)",
+     "artists": "The Cardigans",
+     "image": "https://i.scdn.co/image/ab67616d00001e020aac8ca880151fda470e91af",
+     "name": "Lovefool"
+    },
+    {
+     "id": "7Kohy4v3KLWfUXlv9N3feB",
+     "plays": 18,
+     "album": "Room For Squares",
+     "artists": "John Mayer",
+     "image": "https://i.scdn.co/image/ab67616d00001e028848d57cbfa7751e028f4dc9",
+     "name": "Neon"
+    },
+    {
+     "id": "6gbmylJ7sB7NFfMfTQHosf",
+     "plays": 16,
+     "album": "...I Care Because You Do",
+     "artists": "Aphex Twin",
+     "image": "https://i.scdn.co/image/ab67616d00001e024bcecb123363f1f0f869257c",
+     "name": "Alberto Balsalm"
+    },
+    {
+     "id": "21VsLvoE7elUmJZLSawaMh",
+     "plays": 16,
+     "album": "10",
+     "artists": "Mrs. GREEN APPLE",
+     "image": "https://i.scdn.co/image/ab67616d00001e02232b48311e311ba914af2811",
+     "name": "ライラック"
+    },
+    {
+     "id": "4MBxYOetGDZUDJ02zHDMkW",
+     "plays": 11,
+     "album": "Cloud Cuckoo Land",
+     "artists": "JUNGWOO",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
+     "name": "Cloud Cuckoo Land"
+    },
+    {
+     "id": "4juzduULFJiZVIcrC1tkxE",
+     "plays": 10,
+     "album": "Silent Alarm",
+     "artists": "Bloc Party",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf",
+     "name": "Banquet"
+    },
+    {
+     "id": "6oNvmplQGUkmAh441Teows",
+     "plays": 8,
+     "album": "Divinyls",
+     "artists": "Divinyls",
+     "image": "https://i.scdn.co/image/ab67616d00001e028958b0a05709be231c9e5531",
+     "name": "I Touch Myself"
+    },
+    {
+     "id": "55MIRLbZzpYSmMlRt9ZDWM",
+     "plays": 8,
+     "album": "tick, tick... BOOM! (Soundtrack from the Netflix Film)",
+     "artists": "Andrew Garfield, Joshua Henry, Vanessa Hudgens, Robin de Jesus, Alexandra Shipp, MJ Rodriguez",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c234c3d4bc09167a1cc98c33",
+     "name": "30/90"
+    }
+   ]
+  },
+  {
+   "month": "2026-07",
+   "tracks": [
+    {
+     "id": "6wh8KaxwuFMgRkNdmGFeJw",
+     "plays": 21,
+     "album": "A Tiger's Dream",
+     "artists": "Far East Asian Tigers",
+     "image": "https://i.scdn.co/image/ab67616d00001e02bafaeb1a6524e67858341246",
+     "name": "Petrichor"
+    },
+    {
+     "id": "2p0YyYewSDEcyqoDidXh9G",
+     "plays": 14,
+     "album": "修羅場",
      "artists": "Tokyo Incidents",
-     "image": "https://i.scdn.co/image/ab67616d00001e0291cd8b2000926390b414d14d",
-     "name": "電波通信"
+     "image": "https://i.scdn.co/image/ab67616d00001e02cdbe7f757846e71190e85c26",
+     "name": "修羅場 - シングル"
+    },
+    {
+     "id": "6oNvmplQGUkmAh441Teows",
+     "plays": 14,
+     "album": "Divinyls",
+     "artists": "Divinyls",
+     "image": "https://i.scdn.co/image/ab67616d00001e028958b0a05709be231c9e5531",
+     "name": "I Touch Myself"
+    },
+    {
+     "id": "6tCTCrwG3pTIjYm2o0pnHZ",
+     "plays": 12,
+     "album": "Woo Scribbling Night",
+     "artists": "hathaw9y",
+     "image": "https://i.scdn.co/image/ab67616d00001e02fcf1abbcf6b97965f28d00d9",
+     "name": "Scribble"
+    },
+    {
+     "id": "3McBKxKZLXbE4czUezk5QG",
+     "plays": 12,
+     "album": "Deadbeat",
+     "artists": "Tame Impala",
+     "image": "https://i.scdn.co/image/ab67616d00001e02208500450dcd0fd294d7bd3b",
+     "name": "End Of Summer"
+    },
+    {
+     "id": "0erj7mYKgD1SqZX9hDxwif",
+     "plays": 11,
+     "album": "ジターバグ",
+     "artists": "ELLEGARDEN",
+     "image": "https://i.scdn.co/image/ab67616d00001e02629e43784e3b4c6b907a9335",
+     "name": "ジターバグ"
+    },
+    {
+     "id": "7aQjPecQdIuNd1sz3KCDhD",
+     "plays": 10,
+     "album": "First Band On The Moon (Remastered)",
+     "artists": "The Cardigans",
+     "image": "https://i.scdn.co/image/ab67616d00001e020aac8ca880151fda470e91af",
+     "name": "Lovefool"
+    },
+    {
+     "id": "5XhwjFeptj9D52SW4tKN8u",
+     "plays": 8,
+     "album": "THE PREMIUM SYMPHONY",
+     "artists": "MY FIRST STORY",
+     "image": "https://i.scdn.co/image/ab67616d00001e0286495ff75899baf0a30e4bfa",
+     "name": "REVIVER"
+    },
+    {
+     "id": "1WsNJUSlzdWlmVple6k3u5",
+     "plays": 8,
+     "album": "閃光少女",
+     "artists": "Tokyo Incidents",
+     "image": "https://i.scdn.co/image/ab67616d00001e0253b1f98207e7c416305cf8fe",
+     "name": "閃光少女"
+    },
+    {
+     "id": "4LMvxZPB62spC0GpEpaeCh",
+     "plays": 6,
+     "album": "When we meet again",
+     "artists": "Far East Asian Tigers",
+     "image": "https://i.scdn.co/image/ab67616d00001e0273aad898308e73bf60bd569b",
+     "name": "When we meet again"
+    }
+   ]
+  },
+  {
+   "month": "2026-06",
+   "tracks": [
+    {
+     "id": "4MBxYOetGDZUDJ02zHDMkW",
+     "plays": 39,
+     "album": "Cloud Cuckoo Land",
+     "artists": "JUNGWOO",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
+     "name": "Cloud Cuckoo Land"
+    },
+    {
+     "id": "54bp517Il1j3RUr5MKHvgU",
+     "plays": 31,
+     "album": "A Call from My Dream",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
+     "name": "Treasure hunt"
+    },
+    {
+     "id": "1WsNJUSlzdWlmVple6k3u5",
+     "plays": 31,
+     "album": "閃光少女",
+     "artists": "Tokyo Incidents",
+     "image": "https://i.scdn.co/image/ab67616d00001e0253b1f98207e7c416305cf8fe",
+     "name": "閃光少女"
+    },
+    {
+     "id": "0UfPo4BUMSlnjSw0XDIiL7",
+     "plays": 31,
+     "album": "shining.",
+     "artists": "Tokai",
+     "image": "https://i.scdn.co/image/ab67616d00001e026c1bc72dd9325e2dcc586754",
+     "name": "Kyokuya Fumei"
+    },
+    {
+     "id": "0erj7mYKgD1SqZX9hDxwif",
+     "plays": 29,
+     "album": "ジターバグ",
+     "artists": "ELLEGARDEN",
+     "image": "https://i.scdn.co/image/ab67616d00001e02629e43784e3b4c6b907a9335",
+     "name": "ジターバグ"
+    },
+    {
+     "id": "4rMN8vnOmVvQSMkXp6OLfv",
+     "plays": 19,
+     "album": "Sing Street (Original Motion Picture Soundtrack)",
+     "artists": "Sing Street",
+     "image": "https://i.scdn.co/image/ab67616d00001e02fbee5556f7c4dd0e462cc668",
+     "name": "Drive It Like You Stole It - From \"Sing Street\" Original Motion Picture Soundtrack"
+    },
+    {
+     "id": "11kYt2Obn01EQXJiny97QG",
+     "plays": 18,
+     "album": "Seoul Syntax: Daytime",
+     "artists": "Bek Hyunjin",
+     "image": "https://i.scdn.co/image/ab67616d00001e0240a21382a7455d1f9ad561c0",
+     "name": "Into the Woods"
+    },
+    {
+     "id": "12mcwm60QZRzTOCPv40AT8",
+     "plays": 17,
+     "album": "pullup to busan 4 morE hypEr summEr it’s gonna bE a fuckin moviE",
+     "artists": "Effie",
+     "image": "https://i.scdn.co/image/ab67616d00001e02cfad5ae090f3f075c103f718",
+     "name": "CAN I SIP 담배"
+    },
+    {
+     "id": "78KWPtzyxqY36h1Z4OcgbJ",
+     "plays": 17,
+     "album": "shining.",
+     "artists": "Tokai",
+     "image": "https://i.scdn.co/image/ab67616d00001e026c1bc72dd9325e2dcc586754",
+     "name": "sway"
+    },
+    {
+     "id": "2WLaphS5vogH0CZOlHTxdI",
+     "plays": 15,
+     "album": "MY UNNIES",
+     "artists": "kimj, SEBii, The Deep, Effie",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a89918a304d8a52eb924033e",
+     "name": "MY UNNIES"
+    }
+   ]
+  },
+  {
+   "month": "2026-05",
+   "tracks": [
+    {
+     "id": "4MBxYOetGDZUDJ02zHDMkW",
+     "plays": 55,
+     "album": "Cloud Cuckoo Land",
+     "artists": "JUNGWOO",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
+     "name": "Cloud Cuckoo Land"
+    },
+    {
+     "id": "6qL7sccU4FQS6zUgKCzNu6",
+     "plays": 55,
+     "album": "T H E",
+     "artists": "tricot",
+     "image": "https://i.scdn.co/image/ab67616d00001e02061e6592466a9234af85ef0b",
+     "name": "POOL"
+    },
+    {
+     "id": "1D5L58KLBbceOynTP4DQnY",
+     "plays": 37,
+     "album": "MAMIHLAPINATAPAI",
+     "artists": "ILLIT",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6",
+     "name": "It's Me"
+    },
+    {
+     "id": "2fCwv2ppU5nTRTckomIGsd",
+     "plays": 26,
+     "album": "REDRED",
+     "artists": "CORTIS",
+     "image": "https://i.scdn.co/image/ab67616d00001e0224ace1518851b27e9983f739",
+     "name": "REDRED"
+    },
+    {
+     "id": "1QTNu4oLK5BVtGHZrS8V42",
+     "plays": 22,
+     "album": "Shining Strike",
+     "artists": "Shin In Ryu",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a749ed142b8177cbdec949c9",
+     "name": "Incomplete Echo"
+    },
+    {
+     "id": "4Uq5wddRmBPBD4RHjf9Itm",
+     "plays": 21,
+     "album": "Peach Truck Hijackers",
+     "artists": "Peach Truck Hijackers",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f26715391e9befbea857cf2f",
+     "name": "Fuck You"
+    },
+    {
+     "id": "6n9AvpTLSNunpIr2Gr2AXa",
+     "plays": 21,
+     "album": "potage",
+     "artists": "tricot",
+     "image": "https://i.scdn.co/image/ab67616d00001e020f0f8f3c346fc42cfdcf28f9",
+     "name": "potage"
+    },
+    {
+     "id": "0l7oWWnivURT0r6aUmy8bS",
+     "plays": 19,
+     "album": "Peach Truck Hijackers",
+     "artists": "Peach Truck Hijackers",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f26715391e9befbea857cf2f",
+     "name": "Twisted Lips"
+    },
+    {
+     "id": "4IvZLDtwBHmBmwgDIUbuwa",
+     "plays": 19,
+     "album": "Doolittle",
+     "artists": "Pixies",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e1b208a8d3229b61263899d1",
+     "name": "Here Comes Your Man"
+    },
+    {
+     "id": "637aU7AYlA9cglvyEKWAZR",
+     "plays": 15,
+     "album": "GAEKKUM / GOOD",
+     "artists": "bongjeingan",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e8ac735b2c0282e408acbcb9",
+     "name": "GAEKKUM"
+    }
+   ]
+  },
+  {
+   "month": "2026-04",
+   "tracks": [
+    {
+     "id": "3Uu7JcQAPniaKVBTWSOCAN",
+     "plays": 62,
+     "album": "playbook",
+     "artists": "Noridogam, Samui",
+     "image": "https://i.scdn.co/image/ab67616d00001e0296cc9c20e8e396b9d6de0649",
+     "name": "Hallucination (feat. Samui)"
+    },
+    {
+     "id": "2VdbARHQxe2Oo0PRlXpg4I",
+     "plays": 44,
+     "album": "NAIL",
+     "artists": "Yves, Lolo Zouaï",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d3c43f3e6be5a3a895deb800",
+     "name": "NAIL (feat. Lolo Zouaï)"
+    },
+    {
+     "id": "5dxiriLgC9mu2FbSNqudld",
+     "plays": 34,
+     "album": "FLOWERING",
+     "artists": "AKMU",
+     "image": "https://i.scdn.co/image/ab67616d00001e02bd15713cf9824b7842bcd290",
+     "name": "Paradise of Rumors"
+    },
+    {
+     "id": "58FFbiKFvEUxjST17oOejA",
+     "plays": 28,
+     "album": "Excuse Error",
+     "artists": "WANIMA",
+     "image": "https://i.scdn.co/image/ab67616d00001e02de0fdabfb6cabf3205cb9fa8",
+     "name": "Peace Junkie"
+    },
+    {
+     "id": "3oRw1Wqci8aww8fWildPza",
+     "plays": 26,
+     "album": "Chill",
+     "artists": "KARDI",
+     "image": "https://i.scdn.co/image/ab67616d00001e0205d902f257cf2eec808b84ec",
+     "name": "Watchout"
+    },
+    {
+     "id": "4Oo5FV4sE9QttQHrLm2N26",
+     "plays": 26,
+     "album": "Show Me The Money 12 Semi Final",
+     "artists": "Jung Junhyuk, NATTY",
+     "image": "https://i.scdn.co/image/ab67616d00001e0248153d3b3401ef88b0730798",
+     "name": "KOO KOO (Feat. NATTY of KISS OF LIFE) (Prod. by ZICO, Crush)"
+    },
+    {
+     "id": "0EdMqiKs9LKXhspeQhl4RZ",
+     "plays": 23,
+     "album": "Absolution",
+     "artists": "Muse",
+     "image": "https://i.scdn.co/image/ab67616d00001e024d4c8b5bcdf1114d19f2f546",
+     "name": "Time is Running Out"
+    },
+    {
+     "id": "7rt0kEDWRg3pgTZJKuszoE",
+     "plays": 17,
+     "album": "Brown Sugar",
+     "artists": "D'Angelo",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f6465d4b8cdd34ed4d7853e2",
+     "name": "Brown Sugar"
+    },
+    {
+     "id": "4KmkJjHTNlr1jFY56Lyz4E",
+     "plays": 15,
+     "album": "PINKY UP",
+     "artists": "KATSEYE",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f995fcdb4d6f1c273a3bc56b",
+     "name": "PINKY UP"
+    },
+    {
+     "id": "0hHDMvLvoJh8gYbJIi182A",
+     "plays": 13,
+     "album": "EUSEXUA Afterglow",
+     "artists": "FKA twigs",
+     "image": "https://i.scdn.co/image/ab67616d00001e026089c0f46246e83c090eb0ad",
+     "name": "Sushi"
+    }
+   ]
+  },
+  {
+   "month": "2026-03",
+   "tracks": [
+    {
+     "id": "4MCd47pShcOqA6FnFpfFmm",
+     "plays": 35,
+     "album": "REVIVE+",
+     "artists": "IVE",
+     "image": "https://i.scdn.co/image/ab67616d00001e0243fcf07dd33d19c276cbe3c3",
+     "name": "Odd (GAEUL Solo)"
+    },
+    {
+     "id": "7HDF3vd8D8q16aQcP1RH7e",
+     "plays": 33,
+     "album": "WANG",
+     "artists": "Yoon Da Hye",
+     "image": "https://i.scdn.co/image/ab67616d00001e0294901874ef6c37dc30d69505",
+     "name": "little drummer boy"
+    },
+    {
+     "id": "6qB3lZIfnDC8TE2245NDtO",
+     "plays": 30,
+     "album": "sakanaction",
+     "artists": "sakanaction",
+     "image": "https://i.scdn.co/image/ab67616d00001e026dd4b6207e6e3780e50a24d6",
+     "name": "夜の踊り子"
+    },
+    {
+     "id": "1a19jsjG2DvbN1fVJonKUU",
+     "plays": 29,
+     "album": "This Is How Tomorrow Moves",
+     "artists": "beabadoobee",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
+     "name": "Beaches"
+    },
+    {
+     "id": "7sDkXyDikXhpRz715MdiEp",
+     "plays": 25,
+     "album": "NEW DNA",
+     "artists": "XG",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e9b58064013b722f09296b3e",
+     "name": "PUPPET SHOW"
+    },
+    {
+     "id": "2gIyLzwAB0kagC7WwQaGWy",
+     "plays": 25,
+     "album": "tulip",
+     "artists": "Leina",
+     "image": "https://i.scdn.co/image/ab67616d00001e029f1e50ff9a5006a39c2afdd7",
+     "name": "utatane"
+    },
+    {
+     "id": "6XcyAXAYKQD7FqCG2F2xOu",
+     "plays": 25,
+     "album": "Midnight Sun",
+     "artists": "Zara Larsson",
+     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752",
+     "name": "Hot & Sexy"
+    },
+    {
+     "id": "4OelNEcxPGoCOU29fchcsv",
+     "plays": 24,
+     "album": "MASCARA",
+     "artists": "XG",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d8bb914644898de5012dedf3",
+     "name": "MASCARA"
+    },
+    {
+     "id": "1shjRJKFx2rTS1edo4ctLn",
+     "plays": 22,
+     "album": "WANG",
+     "artists": "Yoon Da Hye",
+     "image": "https://i.scdn.co/image/ab67616d00001e0294901874ef6c37dc30d69505",
+     "name": "Cabriolet (reprise)"
+    },
+    {
+     "id": "7CKNIPYunPhupoNZXdi4GS",
+     "plays": 22,
+     "album": "愛唄",
+     "artists": "GReeeeN",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b631c9faf0f016171f495d6c",
+     "name": "愛唄"
+    }
+   ]
+  },
+  {
+   "month": "2026-02",
+   "tracks": [
+    {
+     "id": "1wJNpkpNrZEZId1F2Gz83K",
+     "plays": 72,
+     "album": "Radio Silence",
+     "artists": "Dragon Pony",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e6a94562bd98f0b17a89eae9",
+     "name": "Radio Silence"
+    },
+    {
+     "id": "1a19jsjG2DvbN1fVJonKUU",
+     "plays": 41,
+     "album": "This Is How Tomorrow Moves",
+     "artists": "beabadoobee",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
+     "name": "Beaches"
+    },
+    {
+     "id": "5Dxoukq4UC29A7OjQTbHgw",
+     "plays": 38,
+     "album": "IT'z ME",
+     "artists": "ITZY",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f919f966de2e069bb709d4ab",
+     "name": "THAT'S A NO NO"
+    },
+    {
+     "id": "6XcyAXAYKQD7FqCG2F2xOu",
+     "plays": 30,
+     "album": "Midnight Sun",
+     "artists": "Zara Larsson",
+     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752",
+     "name": "Hot & Sexy"
+    },
+    {
+     "id": "1rEa59P5yEal5cp1h7kl2e",
+     "plays": 23,
+     "album": "Delulu Pack",
+     "artists": "KiiiKiii",
+     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3",
+     "name": "404 (New Era)"
+    },
+    {
+     "id": "1vZiEInBCBapB6wGhZX9YB",
+     "plays": 23,
+     "album": "Hospital",
+     "artists": "Redoor",
+     "image": "https://i.scdn.co/image/ab67616d00001e02fc4a6dff029db9f27bc4cd17",
+     "name": "Syringe"
+    },
+    {
+     "id": "46LzUNQbhoNBTcBNp0dtsH",
+     "plays": 22,
+     "album": "曖昧",
+     "artists": "WANIMA",
+     "image": "https://i.scdn.co/image/ab67616d00001e021aac483b0229d12f68003d8c",
+     "name": "曖昧"
+    },
+    {
+     "id": "2pz1e16Fx98CRuF6Qx8Xmq",
+     "plays": 22,
+     "album": "Enlightenment",
+     "artists": "THORNAPPLE",
+     "image": "https://i.scdn.co/image/ab67616d00001e023058b770c0c79aaf6f74fcdf",
+     "name": "Romanesque"
+    },
+    {
+     "id": "2QEd05Kp6sGDkc5399s6bM",
+     "plays": 16,
+     "album": "Mean Girls (Original Motion Picture Soundtrack)",
+     "artists": "Samantha Ronson",
+     "image": "https://i.scdn.co/image/ab67616d00001e026a43b1b823882b60e2edfc8c",
+     "name": "Built This Way - Slow Remix"
+    },
+    {
+     "id": "1DwscornXpj8fmOmYVlqZt",
+     "plays": 13,
+     "album": "Fancy Some More?",
+     "artists": "PinkPantheress, Zara Larsson",
+     "image": "https://i.scdn.co/image/ab67616d00001e02684ecc5bc1b724d0106ad694",
+     "name": "Stateside + Zara Larsson"
+    }
+   ]
+  },
+  {
+   "month": "2026-01",
+   "tracks": [
+    {
+     "id": "1rEa59P5yEal5cp1h7kl2e",
+     "plays": 65,
+     "album": "Delulu Pack",
+     "artists": "KiiiKiii",
+     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3",
+     "name": "404 (New Era)"
+    },
+    {
+     "id": "6KYOlIwDHbrbeBbJEtQ0Fj",
+     "plays": 65,
+     "album": "オトノケ - Otonoke",
+     "artists": "Creepy Nuts",
+     "image": "https://i.scdn.co/image/ab67616d00001e021596b18678ae04bd27f85f41",
+     "name": "オトノケ - Otonoke"
+    },
+    {
+     "id": "46LzUNQbhoNBTcBNp0dtsH",
+     "plays": 23,
+     "album": "曖昧",
+     "artists": "WANIMA",
+     "image": "https://i.scdn.co/image/ab67616d00001e021aac483b0229d12f68003d8c",
+     "name": "曖昧"
+    },
+    {
+     "id": "2GYXeZioWBxUgsRZ30fvYt",
+     "plays": 13,
+     "album": "Free Somebody - The 1st Mini Album",
+     "artists": "LUNA",
+     "image": "https://i.scdn.co/image/ab67616d00001e025ce38cb6ab4f8502c245ce50",
+     "name": "Free Somebody"
+    },
+    {
+     "id": "4srk9VdSiPW0IKqeX4KNDb",
+     "plays": 12,
+     "album": "I Did: Bloom (Deluxe)",
+     "artists": "Yves",
+     "image": "https://i.scdn.co/image/ab67616d00001e0202a21855a4d35f53f8869842",
+     "name": "Viola"
+    },
+    {
+     "id": "6rdkCkjk6D12xRpdMXy0I2",
+     "plays": 12,
+     "album": "NewJeans 'Super Shy'",
+     "artists": "NewJeans",
+     "image": "https://i.scdn.co/image/ab67616d00001e023d98a0ae7c78a3a9babaf8af",
+     "name": "New Jeans"
+    },
+    {
+     "id": "07ZkZzMHE6EEbHD50WUrgk",
+     "plays": 11,
+     "album": "SPAGHETTI",
+     "artists": "LE SSERAFIM",
+     "image": "https://i.scdn.co/image/ab67616d00001e026c4a726c271daf4a4b97e35b",
+     "name": "SPAGHETTI (Member ver.)"
+    },
+    {
+     "id": "1pDiRrLro0tlhsPSexB3Zv",
+     "plays": 11,
+     "album": "Tell Me",
+     "artists": "Sassy 009, Blood Orange",
+     "image": "https://i.scdn.co/image/ab67616d00001e029b06b390cacc1762dee26aba",
+     "name": "Tell Me"
+    },
+    {
+     "id": "0Itf0ou6EFsV8oXBFt9tO6",
+     "plays": 10,
+     "album": "LIL FANTASY vol.1",
+     "artists": "CHAEYOUNG",
+     "image": "https://i.scdn.co/image/ab67616d00001e02540aadb7b14c7a404db5959b",
+     "name": "SHOOT (Firecracker)"
+    },
+    {
+     "id": "4gxEY3Mh5FZZDAJAKPNrCS",
+     "plays": 10,
+     "album": "CRAZY (Party Remixes 1)",
+     "artists": "LE SSERAFIM",
+     "image": "https://i.scdn.co/image/ab67616d00001e0231cc95b28680b61772da876f",
+     "name": "CRAZY"
+    }
+   ]
+  },
+  {
+   "month": "2025-12",
+   "tracks": [
+    {
+     "id": "579uHOz2E7JtV3YNNOwJqu",
+     "plays": 45,
+     "album": "A Call from My Dream",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
+     "name": "Beep-Boop, Beep-Boop"
+    },
+    {
+     "id": "3x3npeZ3TOCig6xRYdo7mf",
+     "plays": 24,
+     "album": "COBALT",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e0235ee1214796ed5c0b73ed695",
+     "name": "Fly"
+    },
+    {
+     "id": "1k0JAiH11gHL9dc5dfQjQr",
+     "plays": 22,
+     "album": "NOT CUTE ANYMORE",
+     "artists": "ILLIT",
+     "image": "https://i.scdn.co/image/ab67616d00001e023d09075f6c7fabe9a7234cb3",
+     "name": "NOT CUTE ANYMORE"
+    },
+    {
+     "id": "3unY0p45pcQVnABntzlX8B",
+     "plays": 19,
+     "album": "SO CLOSE TO WHAT??? (deluxe)",
+     "artists": "Tate McRae",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c40dccc1952bb5ed96986869",
+     "name": "HORSESHOE"
+    },
+    {
+     "id": "2sxRUOzDk6GGWi0rEfiwLE",
+     "plays": 17,
+     "album": "Battle Royale",
+     "artists": "Apashe, Panther",
+     "image": "https://i.scdn.co/image/ab67616d00001e020dbfb452892a2ce4ecac5445",
+     "name": "Battle Royale feat. Panther - VIP Mix"
+    },
+    {
+     "id": "2oPCpj9ezVq5D6IJNAGkL2",
+     "plays": 16,
+     "album": "SO CLOSE TO WHAT??? (deluxe)",
+     "artists": "Tate McRae",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c40dccc1952bb5ed96986869",
+     "name": "NOBODY'S GIRL"
+    },
+    {
+     "id": "6bkIfmlSYL5DoJss2EmEMa",
+     "plays": 16,
+     "album": "Angel interview",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e023a64012721600de5ef454fda",
+     "name": "Supernova"
+    },
+    {
+     "id": "1JR7Ko9pkVRXuKWZz8VZQF",
+     "plays": 15,
+     "album": "msnz <Beyond Beauty>",
+     "artists": "tripleS",
+     "image": "https://i.scdn.co/image/ab67616d00001e0273267fc9ae46eeb53515546f",
+     "name": "Cameo Love"
+    },
+    {
+     "id": "68kMQi5l1B8o9N1p9Y5dVo",
+     "plays": 12,
+     "album": "AUTHENTIC",
+     "artists": "Bye Bye Badman",
+     "image": "https://i.scdn.co/image/ab67616d00001e02cae46ece99d92da8bffd428a",
+     "name": "Birthday"
+    },
+    {
+     "id": "0c2DTzgfJ1MV08drqsRwlU",
+     "plays": 12,
+     "album": "Angel interview",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e023a64012721600de5ef454fda",
+     "name": "Mikael"
+    }
+   ]
+  },
+  {
+   "month": "2025-11",
+   "tracks": [
+    {
+     "id": "0c2DTzgfJ1MV08drqsRwlU",
+     "plays": 14,
+     "album": "Angel interview",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e023a64012721600de5ef454fda",
+     "name": "Mikael"
+    },
+    {
+     "id": "579uHOz2E7JtV3YNNOwJqu",
+     "plays": 4,
+     "album": "A Call from My Dream",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
+     "name": "Beep-Boop, Beep-Boop"
+    },
+    {
+     "id": "68kMQi5l1B8o9N1p9Y5dVo",
+     "plays": 3,
+     "album": "AUTHENTIC",
+     "artists": "Bye Bye Badman",
+     "image": "https://i.scdn.co/image/ab67616d00001e02cae46ece99d92da8bffd428a",
+     "name": "Birthday"
+    },
+    {
+     "id": "3x3npeZ3TOCig6xRYdo7mf",
+     "plays": 3,
+     "album": "COBALT",
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e0235ee1214796ed5c0b73ed695",
+     "name": "Fly"
+    },
+    {
+     "id": "5OVHnu9SgsdAravy4UyGq4",
+     "plays": 3,
+     "album": "Silent Alarm",
+     "artists": "Bloc Party",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf",
+     "name": "Helicopter"
+    },
+    {
+     "id": "2oPCpj9ezVq5D6IJNAGkL2",
+     "plays": 3,
+     "album": "SO CLOSE TO WHAT??? (deluxe)",
+     "artists": "Tate McRae",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c40dccc1952bb5ed96986869",
+     "name": "NOBODY'S GIRL"
+    },
+    {
+     "id": "6cGU6sOzRem6E8S7tCme1n",
+     "plays": 2,
+     "album": "メロウ",
+     "artists": "須田景凪",
+     "image": "https://i.scdn.co/image/ab67616d00001e029c4a9cf223b36d1ff061ce41",
+     "name": "メロウ"
+    },
+    {
+     "id": "5FVd6KXrgO9B3JPmC8OPst",
+     "plays": 2,
+     "album": "AM",
+     "artists": "Arctic Monkeys",
+     "image": "https://i.scdn.co/image/ab67616d00001e024ae1c4c5c45aabe565499163",
+     "name": "Do I Wanna Know?"
+    },
+    {
+     "id": "1FvDJ9KGxcqwv1utyPL3JZ",
+     "plays": 2,
+     "album": "The Smiths",
+     "artists": "The Smiths",
+     "image": "https://i.scdn.co/image/ab67616d00001e0246b017e0c96e4186e82df085",
+     "name": "This Charming Man - 2011 Remaster"
+    },
+    {
+     "id": "4juzduULFJiZVIcrC1tkxE",
+     "plays": 2,
+     "album": "Silent Alarm",
+     "artists": "Bloc Party",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf",
+     "name": "Banquet"
     }
    ]
   }
