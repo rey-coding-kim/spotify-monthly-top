@@ -1,5 +1,5 @@
 {
- "last_play": "2026-12-03T04:20:22Z",
+ "last_play": "2026-12-03T04:39:05Z",
  "months": [
   {
    "month": "2026-12",
@@ -7,82 +7,82 @@
     {
      "id": "7ophvrIUAHSbf0uCEb5TzB",
      "plays": 4,
-     "album": "Animal",
+     "name": "Extinction",
      "artists": "THORNAPPLE",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4",
-     "name": "Extinction"
+     "album": "Animal",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4"
+    },
+    {
+     "id": "1a19jsjG2DvbN1fVJonKUU",
+     "plays": 3,
+     "name": "Beaches",
+     "artists": "beabadoobee",
+     "album": "This Is How Tomorrow Moves",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
     },
     {
      "id": "3OEhcaHabVo4Oc2fdMb6DO",
      "plays": 3,
-     "album": "She’s the Best",
+     "name": "Party",
      "artists": "Troye Sivan",
-     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2",
-     "name": "Party"
+     "album": "She’s the Best",
+     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2"
     },
     {
      "id": "0FkaSDPSLyOHFsFAWsB6ef",
      "plays": 2,
-     "album": "KoK",
+     "name": "KoK",
      "artists": "HYUKOH, Yu Su",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d3245b98f740e988e01aebe0",
-     "name": "KoK"
+     "album": "KoK",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d3245b98f740e988e01aebe0"
     },
     {
      "id": "4SG7d0R0SEqbYN3XWZklWZ",
      "plays": 2,
-     "album": "BREAK EVEN",
+     "name": "Pop",
      "artists": "ILLIT",
-     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582",
-     "name": "Pop"
+     "album": "BREAK EVEN",
+     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
     },
     {
-     "id": "1a19jsjG2DvbN1fVJonKUU",
-     "plays": 2,
-     "album": "This Is How Tomorrow Moves",
-     "artists": "beabadoobee",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
-     "name": "Beaches"
+     "id": "6qL7sccU4FQS6zUgKCzNu6",
+     "plays": 1,
+     "name": "POOL",
+     "artists": "tricot",
+     "album": "T H E",
+     "image": "https://i.scdn.co/image/ab67616d00001e02061e6592466a9234af85ef0b"
+    },
+    {
+     "id": "6KYOlIwDHbrbeBbJEtQ0Fj",
+     "plays": 1,
+     "name": "オトノケ - Otonoke",
+     "artists": "Creepy Nuts",
+     "album": "オトノケ - Otonoke",
+     "image": "https://i.scdn.co/image/ab67616d00001e021596b18678ae04bd27f85f41"
+    },
+    {
+     "id": "1qW9PwYYb3NzlzQcSk9zjC",
+     "plays": 1,
+     "name": "曖昧",
+     "artists": "WANIMA",
+     "album": "Catch Up",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f5d9e4094d3602ff4bf98172"
+    },
+    {
+     "id": "1wJNpkpNrZEZId1F2Gz83K",
+     "plays": 1,
+     "name": "Radio Silence",
+     "artists": "Dragon Pony",
+     "album": "Radio Silence",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e6a94562bd98f0b17a89eae9"
     },
     {
      "id": "4MBxYOetGDZUDJ02zHDMkW",
      "plays": 1,
-     "album": "Cloud Cuckoo Land",
+     "name": "Cloud Cuckoo Land",
      "artists": "JUNGWOO",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
-     "name": "Cloud Cuckoo Land"
-    },
-    {
-     "id": "1rEa59P5yEal5cp1h7kl2e",
-     "plays": 1,
-     "album": "Delulu Pack",
-     "artists": "KiiiKiii",
-     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3",
-     "name": "404 (New Era)"
-    },
-    {
-     "id": "0qWoOHqTirzo59FQ9eoECH",
-     "plays": 1,
-     "album": "All I Did Was Dream of You (feat. The Marías)",
-     "artists": "beabadoobee, The Marías",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e0cd9495603ed7f6b4867494",
-     "name": "All I Did Was Dream of You (feat. The Marías)"
-    },
-    {
-     "id": "5sA3i6SGkILMiZW6Fhx4wv",
-     "plays": 1,
-     "album": "the way things go",
-     "artists": "beabadoobee",
-     "image": "https://i.scdn.co/image/ab67616d00001e029c835164f2d56dae7ee8a402",
-     "name": "the way things go"
-    },
-    {
-     "id": "0OpC8hRrbsh24taKOsQBEX",
-     "plays": 1,
-     "album": "This Is How Tomorrow Moves",
-     "artists": "beabadoobee",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
-     "name": "Real Man"
+     "album": "Cloud Cuckoo Land",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
     }
    ]
   },
@@ -217,10 +217,10 @@
     {
      "id": "3OEhcaHabVo4Oc2fdMb6DO",
      "plays": 9,
-     "album": "She’s the Best",
+     "name": "Party",
      "artists": "Troye Sivan",
-     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2",
-     "name": "Party"
+     "album": "She’s the Best",
+     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2"
     },
     {
      "id": "0lWcOHxfnxj1GlVr4zpnyD",
@@ -233,10 +233,10 @@
     {
      "id": "4SG7d0R0SEqbYN3XWZklWZ",
      "plays": 9,
-     "album": "BREAK EVEN",
+     "name": "Pop",
      "artists": "ILLIT",
-     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582",
-     "name": "Pop"
+     "album": "BREAK EVEN",
+     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
     },
     {
      "id": "2l54m0S7hek1gDqU2PbhgV",
@@ -278,10 +278,10 @@
     {
      "id": "3r4rUQn5I8v0jEiwCs2umI",
      "plays": 14,
-     "album": "VOL.05",
+     "name": "COMPLEX",
      "artists": "Gogohawk",
-     "image": "https://i.scdn.co/image/ab67616d00001e0201c68c61bd29b61b42fb265c",
-     "name": "COMPLEX"
+     "album": "VOL.05",
+     "image": "https://i.scdn.co/image/ab67616d00001e0201c68c61bd29b61b42fb265c"
     },
     {
      "id": "0v9L9NsHTis4qyBPG84Khx",
@@ -310,10 +310,10 @@
     {
      "id": "0FkaSDPSLyOHFsFAWsB6ef",
      "plays": 3,
-     "album": "KoK",
+     "name": "KoK",
      "artists": "HYUKOH, Yu Su",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d3245b98f740e988e01aebe0",
-     "name": "KoK"
+     "album": "KoK",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d3245b98f740e988e01aebe0"
     },
     {
      "id": "5hToqzIoAZnCgjPz4p2ELg",
@@ -395,18 +395,18 @@
     {
      "id": "4MBxYOetGDZUDJ02zHDMkW",
      "plays": 11,
-     "album": "Cloud Cuckoo Land",
+     "name": "Cloud Cuckoo Land",
      "artists": "JUNGWOO",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
-     "name": "Cloud Cuckoo Land"
+     "album": "Cloud Cuckoo Land",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
     },
     {
      "id": "4juzduULFJiZVIcrC1tkxE",
      "plays": 10,
-     "album": "Silent Alarm",
+     "name": "Banquet",
      "artists": "Bloc Party",
-     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf",
-     "name": "Banquet"
+     "album": "Silent Alarm",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf"
     },
     {
      "id": "6oNvmplQGUkmAh441Teows",
@@ -517,10 +517,10 @@
     {
      "id": "4MBxYOetGDZUDJ02zHDMkW",
      "plays": 39,
-     "album": "Cloud Cuckoo Land",
+     "name": "Cloud Cuckoo Land",
      "artists": "JUNGWOO",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
-     "name": "Cloud Cuckoo Land"
+     "album": "Cloud Cuckoo Land",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
     },
     {
      "id": "54bp517Il1j3RUr5MKHvgU",
@@ -602,18 +602,18 @@
     {
      "id": "4MBxYOetGDZUDJ02zHDMkW",
      "plays": 55,
-     "album": "Cloud Cuckoo Land",
+     "name": "Cloud Cuckoo Land",
      "artists": "JUNGWOO",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
-     "name": "Cloud Cuckoo Land"
+     "album": "Cloud Cuckoo Land",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
     },
     {
      "id": "6qL7sccU4FQS6zUgKCzNu6",
      "plays": 55,
-     "album": "T H E",
+     "name": "POOL",
      "artists": "tricot",
-     "image": "https://i.scdn.co/image/ab67616d00001e02061e6592466a9234af85ef0b",
-     "name": "POOL"
+     "album": "T H E",
+     "image": "https://i.scdn.co/image/ab67616d00001e02061e6592466a9234af85ef0b"
     },
     {
      "id": "1D5L58KLBbceOynTP4DQnY",
@@ -796,10 +796,10 @@
     {
      "id": "1a19jsjG2DvbN1fVJonKUU",
      "plays": 29,
-     "album": "This Is How Tomorrow Moves",
+     "name": "Beaches",
      "artists": "beabadoobee",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
-     "name": "Beaches"
+     "album": "This Is How Tomorrow Moves",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
     },
     {
      "id": "7sDkXyDikXhpRz715MdiEp",
@@ -820,10 +820,10 @@
     {
      "id": "6XcyAXAYKQD7FqCG2F2xOu",
      "plays": 25,
-     "album": "Midnight Sun",
+     "name": "Hot & Sexy",
      "artists": "Zara Larsson",
-     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752",
-     "name": "Hot & Sexy"
+     "album": "Midnight Sun",
+     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752"
     },
     {
      "id": "4OelNEcxPGoCOU29fchcsv",
@@ -857,18 +857,18 @@
     {
      "id": "1wJNpkpNrZEZId1F2Gz83K",
      "plays": 72,
-     "album": "Radio Silence",
+     "name": "Radio Silence",
      "artists": "Dragon Pony",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e6a94562bd98f0b17a89eae9",
-     "name": "Radio Silence"
+     "album": "Radio Silence",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e6a94562bd98f0b17a89eae9"
     },
     {
      "id": "1a19jsjG2DvbN1fVJonKUU",
      "plays": 41,
-     "album": "This Is How Tomorrow Moves",
+     "name": "Beaches",
      "artists": "beabadoobee",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
-     "name": "Beaches"
+     "album": "This Is How Tomorrow Moves",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
     },
     {
      "id": "5Dxoukq4UC29A7OjQTbHgw",
@@ -881,18 +881,18 @@
     {
      "id": "6XcyAXAYKQD7FqCG2F2xOu",
      "plays": 30,
-     "album": "Midnight Sun",
+     "name": "Hot & Sexy",
      "artists": "Zara Larsson",
-     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752",
-     "name": "Hot & Sexy"
+     "album": "Midnight Sun",
+     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752"
     },
     {
      "id": "1rEa59P5yEal5cp1h7kl2e",
      "plays": 23,
-     "album": "Delulu Pack",
+     "name": "404 (New Era)",
      "artists": "KiiiKiii",
-     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3",
-     "name": "404 (New Era)"
+     "album": "Delulu Pack",
+     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3"
     },
     {
      "id": "1vZiEInBCBapB6wGhZX9YB",
@@ -942,18 +942,18 @@
     {
      "id": "1rEa59P5yEal5cp1h7kl2e",
      "plays": 65,
-     "album": "Delulu Pack",
+     "name": "404 (New Era)",
      "artists": "KiiiKiii",
-     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3",
-     "name": "404 (New Era)"
+     "album": "Delulu Pack",
+     "image": "https://i.scdn.co/image/ab67616d00001e028c77cd2419fcdb44198262a3"
     },
     {
      "id": "6KYOlIwDHbrbeBbJEtQ0Fj",
      "plays": 65,
-     "album": "オトノケ - Otonoke",
+     "name": "オトノケ - Otonoke",
      "artists": "Creepy Nuts",
-     "image": "https://i.scdn.co/image/ab67616d00001e021596b18678ae04bd27f85f41",
-     "name": "オトノケ - Otonoke"
+     "album": "オトノケ - Otonoke",
+     "image": "https://i.scdn.co/image/ab67616d00001e021596b18678ae04bd27f85f41"
     },
     {
      "id": "46LzUNQbhoNBTcBNp0dtsH",
@@ -1184,10 +1184,10 @@
     {
      "id": "4juzduULFJiZVIcrC1tkxE",
      "plays": 2,
-     "album": "Silent Alarm",
+     "name": "Banquet",
      "artists": "Bloc Party",
-     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf",
-     "name": "Banquet"
+     "album": "Silent Alarm",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf"
     }
    ]
   }
