@@ -1,16 +1,24 @@
 {
- "last_play": "2026-12-03T04:39:05Z",
+ "last_play": "2026-12-04T04:50:08Z",
  "months": [
   {
    "month": "2026-12",
    "tracks": [
     {
      "id": "7ophvrIUAHSbf0uCEb5TzB",
-     "plays": 4,
+     "plays": 5,
      "name": "Extinction",
      "artists": "THORNAPPLE",
      "album": "Animal",
      "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4"
+    },
+    {
+     "id": "0i4qKfuKJ3juUsEwnJAxk3",
+     "plays": 3,
+     "name": "Ready, Steady, Go!",
+     "artists": "Harry Styles",
+     "album": "Kiss All The Time. Disco, Occasionally.",
+     "image": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38"
     },
     {
      "id": "1a19jsjG2DvbN1fVJonKUU",
@@ -29,6 +37,14 @@
      "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2"
     },
     {
+     "id": "2kRX6bqqSWcTltduLIWo8c",
+     "plays": 2,
+     "name": "ストラトキャスター・シーサイド '22",
+     "artists": "Suspended 4th",
+     "album": "Travel The Galaxy",
+     "image": "https://i.scdn.co/image/ab67616d00001e0227f439b44ae2d30077e2459a"
+    },
+    {
      "id": "0FkaSDPSLyOHFsFAWsB6ef",
      "plays": 2,
      "name": "KoK",
@@ -45,44 +61,28 @@
      "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
     },
     {
-     "id": "6qL7sccU4FQS6zUgKCzNu6",
+     "id": "2bAQsNqdo62T8akkIvWzGl",
      "plays": 1,
-     "name": "POOL",
-     "artists": "tricot",
-     "album": "T H E",
-     "image": "https://i.scdn.co/image/ab67616d00001e02061e6592466a9234af85ef0b"
+     "name": "RUDE!",
+     "artists": "Hearts2Hearts",
+     "album": "RUDE!",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d505bec2fbfee5857725d333"
     },
     {
-     "id": "6KYOlIwDHbrbeBbJEtQ0Fj",
+     "id": "637aU7AYlA9cglvyEKWAZR",
      "plays": 1,
-     "name": "オトノケ - Otonoke",
-     "artists": "Creepy Nuts",
-     "album": "オトノケ - Otonoke",
-     "image": "https://i.scdn.co/image/ab67616d00001e021596b18678ae04bd27f85f41"
+     "name": "GAEKKUM",
+     "artists": "bongjeingan",
+     "album": "GAEKKUM / GOOD",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e8ac735b2c0282e408acbcb9"
     },
     {
-     "id": "1qW9PwYYb3NzlzQcSk9zjC",
+     "id": "1D5L58KLBbceOynTP4DQnY",
      "plays": 1,
-     "name": "曖昧",
-     "artists": "WANIMA",
-     "album": "Catch Up",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f5d9e4094d3602ff4bf98172"
-    },
-    {
-     "id": "1wJNpkpNrZEZId1F2Gz83K",
-     "plays": 1,
-     "name": "Radio Silence",
-     "artists": "Dragon Pony",
-     "album": "Radio Silence",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e6a94562bd98f0b17a89eae9"
-    },
-    {
-     "id": "4MBxYOetGDZUDJ02zHDMkW",
-     "plays": 1,
-     "name": "Cloud Cuckoo Land",
-     "artists": "JUNGWOO",
-     "album": "Cloud Cuckoo Land",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
+     "name": "It's Me",
+     "artists": "ILLIT",
+     "album": "MAMIHLAPINATAPAI",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6"
     }
    ]
   },
@@ -262,10 +262,10 @@
     {
      "id": "0i4qKfuKJ3juUsEwnJAxk3",
      "plays": 21,
-     "album": "Kiss All The Time. Disco, Occasionally.",
+     "name": "Ready, Steady, Go!",
      "artists": "Harry Styles",
-     "image": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
-     "name": "Ready, Steady, Go!"
+     "album": "Kiss All The Time. Disco, Occasionally.",
+     "image": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38"
     },
     {
      "id": "4YeDaklVUU0TFSRsgKuO5N",
@@ -403,10 +403,10 @@
     {
      "id": "4juzduULFJiZVIcrC1tkxE",
      "plays": 10,
-     "name": "Banquet",
-     "artists": "Bloc Party",
      "album": "Silent Alarm",
-     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf"
+     "artists": "Bloc Party",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf",
+     "name": "Banquet"
     },
     {
      "id": "6oNvmplQGUkmAh441Teows",
@@ -525,10 +525,10 @@
     {
      "id": "54bp517Il1j3RUr5MKHvgU",
      "plays": 31,
-     "album": "A Call from My Dream",
+     "name": "Treasure hunt",
      "artists": "Meaningful Stone",
-     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
-     "name": "Treasure hunt"
+     "album": "A Call from My Dream",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f"
     },
     {
      "id": "1WsNJUSlzdWlmVple6k3u5",
@@ -618,10 +618,10 @@
     {
      "id": "1D5L58KLBbceOynTP4DQnY",
      "plays": 37,
-     "album": "MAMIHLAPINATAPAI",
+     "name": "It's Me",
      "artists": "ILLIT",
-     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6",
-     "name": "It's Me"
+     "album": "MAMIHLAPINATAPAI",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6"
     },
     {
      "id": "2fCwv2ppU5nTRTckomIGsd",
@@ -674,10 +674,10 @@
     {
      "id": "637aU7AYlA9cglvyEKWAZR",
      "plays": 15,
-     "album": "GAEKKUM / GOOD",
+     "name": "GAEKKUM",
      "artists": "bongjeingan",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e8ac735b2c0282e408acbcb9",
-     "name": "GAEKKUM"
+     "album": "GAEKKUM / GOOD",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e8ac735b2c0282e408acbcb9"
     }
    ]
   },
@@ -687,10 +687,10 @@
     {
      "id": "3Uu7JcQAPniaKVBTWSOCAN",
      "plays": 62,
-     "album": "playbook",
+     "name": "Hallucination (feat. Samui)",
      "artists": "Noridogam, Samui",
-     "image": "https://i.scdn.co/image/ab67616d00001e0296cc9c20e8e396b9d6de0649",
-     "name": "Hallucination (feat. Samui)"
+     "album": "playbook",
+     "image": "https://i.scdn.co/image/ab67616d00001e0296cc9c20e8e396b9d6de0649"
     },
     {
      "id": "2VdbARHQxe2Oo0PRlXpg4I",
@@ -828,10 +828,10 @@
     {
      "id": "4OelNEcxPGoCOU29fchcsv",
      "plays": 24,
-     "album": "MASCARA",
+     "name": "MASCARA",
      "artists": "XG",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d8bb914644898de5012dedf3",
-     "name": "MASCARA"
+     "album": "MASCARA",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d8bb914644898de5012dedf3"
     },
     {
      "id": "1shjRJKFx2rTS1edo4ctLn",
@@ -897,10 +897,10 @@
     {
      "id": "1vZiEInBCBapB6wGhZX9YB",
      "plays": 23,
-     "album": "Hospital",
+     "name": "Syringe",
      "artists": "Redoor",
-     "image": "https://i.scdn.co/image/ab67616d00001e02fc4a6dff029db9f27bc4cd17",
-     "name": "Syringe"
+     "album": "Hospital",
+     "image": "https://i.scdn.co/image/ab67616d00001e02fc4a6dff029db9f27bc4cd17"
     },
     {
      "id": "46LzUNQbhoNBTcBNp0dtsH",
@@ -1006,10 +1006,10 @@
     {
      "id": "0Itf0ou6EFsV8oXBFt9tO6",
      "plays": 10,
-     "album": "LIL FANTASY vol.1",
+     "name": "SHOOT (Firecracker)",
      "artists": "CHAEYOUNG",
-     "image": "https://i.scdn.co/image/ab67616d00001e02540aadb7b14c7a404db5959b",
-     "name": "SHOOT (Firecracker)"
+     "album": "LIL FANTASY vol.1",
+     "image": "https://i.scdn.co/image/ab67616d00001e02540aadb7b14c7a404db5959b"
     },
     {
      "id": "4gxEY3Mh5FZZDAJAKPNrCS",
@@ -1184,10 +1184,10 @@
     {
      "id": "4juzduULFJiZVIcrC1tkxE",
      "plays": 2,
-     "name": "Banquet",
-     "artists": "Bloc Party",
      "album": "Silent Alarm",
-     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf"
+     "artists": "Bloc Party",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dd5fbd879c9189622463b3bf",
+     "name": "Banquet"
     }
    ]
   }
