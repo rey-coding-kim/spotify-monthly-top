@@ -1,9 +1,17 @@
 {
- "last_play": "2026-12-07T01:09:02Z",
+ "last_play": "2026-12-07T07:56:44Z",
  "months": [
   {
    "month": "2026-12",
    "tracks": [
+    {
+     "id": "3ZveIOcuTmBlTXH7tGS0dR",
+     "plays": 13,
+     "name": "DEPENDS",
+     "artists": "XG",
+     "album": "DEPENDS",
+     "image": "https://i.scdn.co/image/ab67616d00001e023c1452705016ce7d0c94dd7f"
+    },
     {
      "id": "7ophvrIUAHSbf0uCEb5TzB",
      "plays": 5,
@@ -11,14 +19,6 @@
      "artists": "THORNAPPLE",
      "album": "Animal",
      "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4"
-    },
-    {
-     "id": "3ZveIOcuTmBlTXH7tGS0dR",
-     "plays": 4,
-     "name": "DEPENDS",
-     "artists": "XG",
-     "album": "DEPENDS",
-     "image": "https://i.scdn.co/image/ab67616d00001e023c1452705016ce7d0c94dd7f"
     },
     {
      "id": "0i4qKfuKJ3juUsEwnJAxk3",
@@ -69,20 +69,20 @@
      "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
     },
     {
-     "id": "0nysLgmTTWe6PNIjlxC8gH",
+     "id": "4gs07VlJST4bdxGbBsXVue",
      "plays": 1,
-     "name": "海と山椒魚",
-     "artists": "Kenshi Yonezu",
-     "album": "YANKEE",
-     "image": "https://i.scdn.co/image/ab67616d00001e024f220d17ad81c943221ce335"
+     "name": "Heartbreak Warfare",
+     "artists": "John Mayer",
+     "album": "Battle Studies",
+     "image": "https://i.scdn.co/image/ab67616d00001e021e3dbe4453ed61633c472fbe"
     },
     {
-     "id": "2bAQsNqdo62T8akkIvWzGl",
+     "id": "4RFLQTqwM3CYgBGzpuc3cG",
      "plays": 1,
-     "name": "RUDE!",
-     "artists": "Hearts2Hearts",
-     "album": "RUDE!",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d505bec2fbfee5857725d333"
+     "name": "KISS N TELL - English Version",
+     "artists": "aespa",
+     "album": "KISS N TELL (English Version)",
+     "image": "https://i.scdn.co/image/ab67616d00001e0280e76965625e40de4249dc43"
     }
    ]
   },
