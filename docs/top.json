@@ -1,5 +1,5 @@
 {
- "last_play": "2026-12-04T04:50:08Z",
+ "last_play": "2026-12-07T01:09:02Z",
  "months": [
   {
    "month": "2026-12",
@@ -11,6 +11,14 @@
      "artists": "THORNAPPLE",
      "album": "Animal",
      "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4"
+    },
+    {
+     "id": "3ZveIOcuTmBlTXH7tGS0dR",
+     "plays": 4,
+     "name": "DEPENDS",
+     "artists": "XG",
+     "album": "DEPENDS",
+     "image": "https://i.scdn.co/image/ab67616d00001e023c1452705016ce7d0c94dd7f"
     },
     {
      "id": "0i4qKfuKJ3juUsEwnJAxk3",
@@ -31,10 +39,10 @@
     {
      "id": "3OEhcaHabVo4Oc2fdMb6DO",
      "plays": 3,
-     "name": "Party",
-     "artists": "Troye Sivan",
      "album": "She’s the Best",
-     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2"
+     "artists": "Troye Sivan",
+     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2",
+     "name": "Party"
     },
     {
      "id": "2kRX6bqqSWcTltduLIWo8c",
@@ -61,28 +69,20 @@
      "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
     },
     {
+     "id": "0nysLgmTTWe6PNIjlxC8gH",
+     "plays": 1,
+     "name": "海と山椒魚",
+     "artists": "Kenshi Yonezu",
+     "album": "YANKEE",
+     "image": "https://i.scdn.co/image/ab67616d00001e024f220d17ad81c943221ce335"
+    },
+    {
      "id": "2bAQsNqdo62T8akkIvWzGl",
      "plays": 1,
      "name": "RUDE!",
      "artists": "Hearts2Hearts",
      "album": "RUDE!",
      "image": "https://i.scdn.co/image/ab67616d00001e02d505bec2fbfee5857725d333"
-    },
-    {
-     "id": "637aU7AYlA9cglvyEKWAZR",
-     "plays": 1,
-     "name": "GAEKKUM",
-     "artists": "bongjeingan",
-     "album": "GAEKKUM / GOOD",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e8ac735b2c0282e408acbcb9"
-    },
-    {
-     "id": "1D5L58KLBbceOynTP4DQnY",
-     "plays": 1,
-     "name": "It's Me",
-     "artists": "ILLIT",
-     "album": "MAMIHLAPINATAPAI",
-     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6"
     }
    ]
   },
@@ -217,10 +217,10 @@
     {
      "id": "3OEhcaHabVo4Oc2fdMb6DO",
      "plays": 9,
-     "name": "Party",
-     "artists": "Troye Sivan",
      "album": "She’s the Best",
-     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2"
+     "artists": "Troye Sivan",
+     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2",
+     "name": "Party"
     },
     {
      "id": "0lWcOHxfnxj1GlVr4zpnyD",
@@ -278,10 +278,10 @@
     {
      "id": "3r4rUQn5I8v0jEiwCs2umI",
      "plays": 14,
-     "name": "COMPLEX",
-     "artists": "Gogohawk",
      "album": "VOL.05",
-     "image": "https://i.scdn.co/image/ab67616d00001e0201c68c61bd29b61b42fb265c"
+     "artists": "Gogohawk",
+     "image": "https://i.scdn.co/image/ab67616d00001e0201c68c61bd29b61b42fb265c",
+     "name": "COMPLEX"
     },
     {
      "id": "0v9L9NsHTis4qyBPG84Khx",
@@ -820,10 +820,10 @@
     {
      "id": "6XcyAXAYKQD7FqCG2F2xOu",
      "plays": 25,
-     "name": "Hot & Sexy",
-     "artists": "Zara Larsson",
      "album": "Midnight Sun",
-     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752"
+     "artists": "Zara Larsson",
+     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752",
+     "name": "Hot & Sexy"
     },
     {
      "id": "4OelNEcxPGoCOU29fchcsv",
@@ -881,10 +881,10 @@
     {
      "id": "6XcyAXAYKQD7FqCG2F2xOu",
      "plays": 30,
-     "name": "Hot & Sexy",
-     "artists": "Zara Larsson",
      "album": "Midnight Sun",
-     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752"
+     "artists": "Zara Larsson",
+     "image": "https://i.scdn.co/image/ab67616d00001e0293872dded9b6fe861ac52752",
+     "name": "Hot & Sexy"
     },
     {
      "id": "1rEa59P5yEal5cp1h7kl2e",
