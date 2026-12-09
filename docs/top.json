@@ -1,9 +1,17 @@
 {
- "last_play": "2026-12-08T09:23:24Z",
+ "last_play": "2026-12-09T06:55:37Z",
  "months": [
   {
    "month": "2026-12",
    "tracks": [
+    {
+     "id": "2Ziaix3sD6hUArGPwkzTGN",
+     "plays": 21,
+     "name": "SURRENDER",
+     "artists": "PIETA",
+     "album": "SAVE ME",
+     "image": "https://i.scdn.co/image/ab67616d00001e026e1f396958797c4f97c7b72e"
+    },
     {
      "id": "3ZveIOcuTmBlTXH7tGS0dR",
      "plays": 13,
@@ -13,36 +21,28 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023c1452705016ce7d0c94dd7f"
     },
     {
-     "id": "2Ziaix3sD6hUArGPwkzTGN",
-     "plays": 9,
-     "name": "SURRENDER",
-     "artists": "PIETA",
-     "album": "SAVE ME",
-     "image": "https://i.scdn.co/image/ab67616d00001e026e1f396958797c4f97c7b72e"
-    },
-    {
      "id": "7ophvrIUAHSbf0uCEb5TzB",
      "plays": 5,
-     "name": "Extinction",
-     "artists": "THORNAPPLE",
      "album": "Animal",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4"
+     "artists": "THORNAPPLE",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4",
+     "name": "Extinction"
     },
     {
      "id": "0i4qKfuKJ3juUsEwnJAxk3",
      "plays": 3,
-     "name": "Ready, Steady, Go!",
-     "artists": "Harry Styles",
      "album": "Kiss All The Time. Disco, Occasionally.",
-     "image": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38"
+     "artists": "Harry Styles",
+     "image": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
+     "name": "Ready, Steady, Go!"
     },
     {
      "id": "1a19jsjG2DvbN1fVJonKUU",
      "plays": 3,
-     "name": "Beaches",
-     "artists": "beabadoobee",
      "album": "This Is How Tomorrow Moves",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+     "artists": "beabadoobee",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
+     "name": "Beaches"
     },
     {
      "id": "3OEhcaHabVo4Oc2fdMb6DO",
@@ -262,10 +262,10 @@
     {
      "id": "0i4qKfuKJ3juUsEwnJAxk3",
      "plays": 21,
-     "name": "Ready, Steady, Go!",
-     "artists": "Harry Styles",
      "album": "Kiss All The Time. Disco, Occasionally.",
-     "image": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38"
+     "artists": "Harry Styles",
+     "image": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
+     "name": "Ready, Steady, Go!"
     },
     {
      "id": "4YeDaklVUU0TFSRsgKuO5N",
@@ -395,10 +395,10 @@
     {
      "id": "4MBxYOetGDZUDJ02zHDMkW",
      "plays": 11,
-     "name": "Cloud Cuckoo Land",
-     "artists": "JUNGWOO",
      "album": "Cloud Cuckoo Land",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
+     "artists": "JUNGWOO",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
+     "name": "Cloud Cuckoo Land"
     },
     {
      "id": "4juzduULFJiZVIcrC1tkxE",
@@ -517,18 +517,18 @@
     {
      "id": "4MBxYOetGDZUDJ02zHDMkW",
      "plays": 39,
-     "name": "Cloud Cuckoo Land",
-     "artists": "JUNGWOO",
      "album": "Cloud Cuckoo Land",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
+     "artists": "JUNGWOO",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
+     "name": "Cloud Cuckoo Land"
     },
     {
      "id": "54bp517Il1j3RUr5MKHvgU",
      "plays": 31,
-     "name": "Treasure hunt",
-     "artists": "Meaningful Stone",
      "album": "A Call from My Dream",
-     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f"
+     "artists": "Meaningful Stone",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
+     "name": "Treasure hunt"
     },
     {
      "id": "1WsNJUSlzdWlmVple6k3u5",
@@ -602,18 +602,18 @@
     {
      "id": "4MBxYOetGDZUDJ02zHDMkW",
      "plays": 55,
-     "name": "Cloud Cuckoo Land",
-     "artists": "JUNGWOO",
      "album": "Cloud Cuckoo Land",
-     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc"
+     "artists": "JUNGWOO",
+     "image": "https://i.scdn.co/image/ab67616d00001e0215e86c06309cad4f62f9dbdc",
+     "name": "Cloud Cuckoo Land"
     },
     {
      "id": "6qL7sccU4FQS6zUgKCzNu6",
      "plays": 55,
-     "name": "POOL",
-     "artists": "tricot",
      "album": "T H E",
-     "image": "https://i.scdn.co/image/ab67616d00001e02061e6592466a9234af85ef0b"
+     "artists": "tricot",
+     "image": "https://i.scdn.co/image/ab67616d00001e02061e6592466a9234af85ef0b",
+     "name": "POOL"
     },
     {
      "id": "1D5L58KLBbceOynTP4DQnY",
@@ -687,10 +687,10 @@
     {
      "id": "3Uu7JcQAPniaKVBTWSOCAN",
      "plays": 62,
-     "name": "Hallucination (feat. Samui)",
-     "artists": "Noridogam, Samui",
      "album": "playbook",
-     "image": "https://i.scdn.co/image/ab67616d00001e0296cc9c20e8e396b9d6de0649"
+     "artists": "Noridogam, Samui",
+     "image": "https://i.scdn.co/image/ab67616d00001e0296cc9c20e8e396b9d6de0649",
+     "name": "Hallucination (feat. Samui)"
     },
     {
      "id": "2VdbARHQxe2Oo0PRlXpg4I",
@@ -796,10 +796,10 @@
     {
      "id": "1a19jsjG2DvbN1fVJonKUU",
      "plays": 29,
-     "name": "Beaches",
-     "artists": "beabadoobee",
      "album": "This Is How Tomorrow Moves",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+     "artists": "beabadoobee",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
+     "name": "Beaches"
     },
     {
      "id": "7sDkXyDikXhpRz715MdiEp",
@@ -857,18 +857,18 @@
     {
      "id": "1wJNpkpNrZEZId1F2Gz83K",
      "plays": 72,
-     "name": "Radio Silence",
-     "artists": "Dragon Pony",
      "album": "Radio Silence",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e6a94562bd98f0b17a89eae9"
+     "artists": "Dragon Pony",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e6a94562bd98f0b17a89eae9",
+     "name": "Radio Silence"
     },
     {
      "id": "1a19jsjG2DvbN1fVJonKUU",
      "plays": 41,
-     "name": "Beaches",
-     "artists": "beabadoobee",
      "album": "This Is How Tomorrow Moves",
-     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa"
+     "artists": "beabadoobee",
+     "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
+     "name": "Beaches"
     },
     {
      "id": "5Dxoukq4UC29A7OjQTbHgw",
@@ -950,10 +950,10 @@
     {
      "id": "6KYOlIwDHbrbeBbJEtQ0Fj",
      "plays": 65,
-     "name": "オトノケ - Otonoke",
-     "artists": "Creepy Nuts",
      "album": "オトノケ - Otonoke",
-     "image": "https://i.scdn.co/image/ab67616d00001e021596b18678ae04bd27f85f41"
+     "artists": "Creepy Nuts",
+     "image": "https://i.scdn.co/image/ab67616d00001e021596b18678ae04bd27f85f41",
+     "name": "オトノケ - Otonoke"
     },
     {
      "id": "46LzUNQbhoNBTcBNp0dtsH",
