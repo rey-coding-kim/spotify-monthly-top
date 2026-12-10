@@ -1,12 +1,12 @@
 {
- "last_play": "2026-12-09T09:18:29Z",
+ "last_play": "2026-12-10T10:00:18Z",
  "months": [
   {
    "month": "2026-12",
    "tracks": [
     {
      "id": "2Ziaix3sD6hUArGPwkzTGN",
-     "plays": 22,
+     "plays": 25,
      "name": "SURRENDER",
      "artists": "PIETA",
      "album": "SAVE ME",
@@ -14,7 +14,7 @@
     },
     {
      "id": "3ZveIOcuTmBlTXH7tGS0dR",
-     "plays": 13,
+     "plays": 14,
      "name": "DEPENDS",
      "artists": "XG",
      "album": "DEPENDS",
@@ -27,6 +27,22 @@
      "artists": "THORNAPPLE",
      "image": "https://i.scdn.co/image/ab67616d00001e02a231945313803fb53166ccc4",
      "name": "Extinction"
+    },
+    {
+     "id": "2kRX6bqqSWcTltduLIWo8c",
+     "plays": 3,
+     "name": "ストラトキャスター・シーサイド '22",
+     "artists": "Suspended 4th",
+     "album": "Travel The Galaxy",
+     "image": "https://i.scdn.co/image/ab67616d00001e0227f439b44ae2d30077e2459a"
+    },
+    {
+     "id": "4SG7d0R0SEqbYN3XWZklWZ",
+     "plays": 3,
+     "name": "Pop",
+     "artists": "ILLIT",
+     "album": "BREAK EVEN",
+     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
     },
     {
      "id": "0i4qKfuKJ3juUsEwnJAxk3",
@@ -53,32 +69,16 @@
      "name": "Party"
     },
     {
-     "id": "2kRX6bqqSWcTltduLIWo8c",
+     "id": "4RFLQTqwM3CYgBGzpuc3cG",
      "plays": 2,
-     "name": "ストラトキャスター・シーサイド '22",
-     "artists": "Suspended 4th",
-     "album": "Travel The Galaxy",
-     "image": "https://i.scdn.co/image/ab67616d00001e0227f439b44ae2d30077e2459a"
-    },
-    {
-     "id": "0FkaSDPSLyOHFsFAWsB6ef",
-     "plays": 2,
-     "album": "KoK",
-     "artists": "HYUKOH, Yu Su",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d3245b98f740e988e01aebe0",
-     "name": "KoK"
-    },
-    {
-     "id": "4SG7d0R0SEqbYN3XWZklWZ",
-     "plays": 2,
-     "album": "BREAK EVEN",
-     "artists": "ILLIT",
-     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582",
-     "name": "Pop"
+     "name": "KISS N TELL - English Version",
+     "artists": "aespa",
+     "album": "KISS N TELL (English Version)",
+     "image": "https://i.scdn.co/image/ab67616d00001e0280e76965625e40de4249dc43"
     },
     {
      "id": "4MeXE7YF459t1PbFTtAklF",
-     "plays": 1,
+     "plays": 2,
      "name": "I Don't Need No Doctor - Live at the Nokia Theatre, Los Angeles, CA - December 2007",
      "artists": "John Mayer",
      "album": "Where the Light Is: John Mayer Live In Los Angeles",
@@ -148,10 +148,10 @@
     {
      "id": "1CEGmOUxYznZKvh9pcP13R",
      "plays": 9,
-     "album": "Recovering",
+     "name": "Recovering 2",
      "artists": "KIRARA, gongwon",
-     "image": "https://i.scdn.co/image/ab67616d00001e025e76253014da991392d000c7",
-     "name": "Recovering 2"
+     "album": "Recovering",
+     "image": "https://i.scdn.co/image/ab67616d00001e025e76253014da991392d000c7"
     },
     {
      "id": "1D7A7DCIGc5FOecwhvdpKl",
@@ -164,10 +164,10 @@
     {
      "id": "6ZRzcyx079LfWFFtBUaGLp",
      "plays": 9,
-     "album": "the green planet (Feat. J-Tong)",
+     "name": "the green planet (Feat. J-Tong)",
      "artists": "northfacegawd, J-Tong",
-     "image": "https://i.scdn.co/image/ab67616d00001e0210c7c5043c7060630c688e84",
-     "name": "the green planet (Feat. J-Tong)"
+     "album": "the green planet (Feat. J-Tong)",
+     "image": "https://i.scdn.co/image/ab67616d00001e0210c7c5043c7060630c688e84"
     }
    ]
   },
@@ -233,10 +233,10 @@
     {
      "id": "4SG7d0R0SEqbYN3XWZklWZ",
      "plays": 9,
-     "album": "BREAK EVEN",
+     "name": "Pop",
      "artists": "ILLIT",
-     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582",
-     "name": "Pop"
+     "album": "BREAK EVEN",
+     "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
     },
     {
      "id": "2l54m0S7hek1gDqU2PbhgV",
@@ -618,10 +618,10 @@
     {
      "id": "1D5L58KLBbceOynTP4DQnY",
      "plays": 37,
-     "name": "It's Me",
-     "artists": "ILLIT",
      "album": "MAMIHLAPINATAPAI",
-     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6"
+     "artists": "ILLIT",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6",
+     "name": "It's Me"
     },
     {
      "id": "2fCwv2ppU5nTRTckomIGsd",
@@ -674,10 +674,10 @@
     {
      "id": "637aU7AYlA9cglvyEKWAZR",
      "plays": 15,
-     "name": "GAEKKUM",
-     "artists": "bongjeingan",
      "album": "GAEKKUM / GOOD",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e8ac735b2c0282e408acbcb9"
+     "artists": "bongjeingan",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e8ac735b2c0282e408acbcb9",
+     "name": "GAEKKUM"
     }
    ]
   },
@@ -897,10 +897,10 @@
     {
      "id": "1vZiEInBCBapB6wGhZX9YB",
      "plays": 23,
-     "name": "Syringe",
-     "artists": "Redoor",
      "album": "Hospital",
-     "image": "https://i.scdn.co/image/ab67616d00001e02fc4a6dff029db9f27bc4cd17"
+     "artists": "Redoor",
+     "image": "https://i.scdn.co/image/ab67616d00001e02fc4a6dff029db9f27bc4cd17",
+     "name": "Syringe"
     },
     {
      "id": "46LzUNQbhoNBTcBNp0dtsH",
@@ -1006,10 +1006,10 @@
     {
      "id": "0Itf0ou6EFsV8oXBFt9tO6",
      "plays": 10,
-     "name": "SHOOT (Firecracker)",
-     "artists": "CHAEYOUNG",
      "album": "LIL FANTASY vol.1",
-     "image": "https://i.scdn.co/image/ab67616d00001e02540aadb7b14c7a404db5959b"
+     "artists": "CHAEYOUNG",
+     "image": "https://i.scdn.co/image/ab67616d00001e02540aadb7b14c7a404db5959b",
+     "name": "SHOOT (Firecracker)"
     },
     {
      "id": "4gxEY3Mh5FZZDAJAKPNrCS",
