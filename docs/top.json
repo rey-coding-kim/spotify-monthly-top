@@ -1,5 +1,5 @@
 {
- "last_play": "2026-12-13T11:22:00Z",
+ "last_play": "2026-12-15T05:21:36Z",
  "months": [
   {
    "month": "2026-12",
@@ -15,10 +15,18 @@
     {
      "id": "3ZveIOcuTmBlTXH7tGS0dR",
      "plays": 14,
-     "name": "DEPENDS",
-     "artists": "XG",
      "album": "DEPENDS",
-     "image": "https://i.scdn.co/image/ab67616d00001e023c1452705016ce7d0c94dd7f"
+     "artists": "XG",
+     "image": "https://i.scdn.co/image/ab67616d00001e023c1452705016ce7d0c94dd7f",
+     "name": "DEPENDS"
+    },
+    {
+     "id": "1D5L58KLBbceOynTP4DQnY",
+     "plays": 7,
+     "name": "It's Me",
+     "artists": "ILLIT",
+     "album": "MAMIHLAPINATAPAI",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6"
     },
     {
      "id": "7KdDxUxbEISXQ7h6qixF6Q",
@@ -37,20 +45,28 @@
      "name": "Extinction"
     },
     {
-     "id": "2kRX6bqqSWcTltduLIWo8c",
-     "plays": 3,
-     "name": "ストラトキャスター・シーサイド '22",
-     "artists": "Suspended 4th",
-     "album": "Travel The Galaxy",
-     "image": "https://i.scdn.co/image/ab67616d00001e0227f439b44ae2d30077e2459a"
-    },
-    {
      "id": "4SG7d0R0SEqbYN3XWZklWZ",
-     "plays": 3,
+     "plays": 4,
      "name": "Pop",
      "artists": "ILLIT",
      "album": "BREAK EVEN",
      "image": "https://i.scdn.co/image/ab67616d00001e021f58c639b6168c4201474582"
+    },
+    {
+     "id": "4RFLQTqwM3CYgBGzpuc3cG",
+     "plays": 3,
+     "name": "KISS N TELL - English Version",
+     "artists": "aespa",
+     "album": "KISS N TELL (English Version)",
+     "image": "https://i.scdn.co/image/ab67616d00001e0280e76965625e40de4249dc43"
+    },
+    {
+     "id": "2kRX6bqqSWcTltduLIWo8c",
+     "plays": 3,
+     "album": "Travel The Galaxy",
+     "artists": "Suspended 4th",
+     "image": "https://i.scdn.co/image/ab67616d00001e0227f439b44ae2d30077e2459a",
+     "name": "ストラトキャスター・シーサイド '22"
     },
     {
      "id": "0i4qKfuKJ3juUsEwnJAxk3",
@@ -67,22 +83,6 @@
      "artists": "beabadoobee",
      "image": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
      "name": "Beaches"
-    },
-    {
-     "id": "3OEhcaHabVo4Oc2fdMb6DO",
-     "plays": 3,
-     "album": "She’s the Best",
-     "artists": "Troye Sivan",
-     "image": "https://i.scdn.co/image/ab67616d00001e024dae177fcfce289edd39bed2",
-     "name": "Party"
-    },
-    {
-     "id": "0mAjvvW0fS33gaTmeI7pXu",
-     "plays": 2,
-     "name": "Ironism",
-     "artists": "위댄스 Wedance",
-     "album": "Dance Pop",
-     "image": "https://i.scdn.co/image/ab67616d00001e02bcf8c52d0e2718826e1c51c2"
     }
    ]
   },
@@ -116,18 +116,18 @@
     {
      "id": "579uHOz2E7JtV3YNNOwJqu",
      "plays": 13,
-     "album": "A Call from My Dream",
+     "name": "Beep-Boop, Beep-Boop",
      "artists": "Meaningful Stone",
-     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
-     "name": "Beep-Boop, Beep-Boop"
+     "album": "A Call from My Dream",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f"
     },
     {
      "id": "2aQdJLbJifR8QFNvtyaxj8",
      "plays": 10,
-     "name": "OMOIDE IN MY HEAD",
-     "artists": "Number Girl",
      "album": "OMOIDE IN MY HEAD 1 ～BEST & B-SIDES～",
-     "image": "https://i.scdn.co/image/ab67616d00001e020e8f8f5edbbf6302c48a1d6d"
+     "artists": "Number Girl",
+     "image": "https://i.scdn.co/image/ab67616d00001e020e8f8f5edbbf6302c48a1d6d",
+     "name": "OMOIDE IN MY HEAD"
     },
     {
      "id": "3O9fksBS42NeGNc8kz16fn",
@@ -148,10 +148,10 @@
     {
      "id": "1CEGmOUxYznZKvh9pcP13R",
      "plays": 9,
-     "name": "Recovering 2",
-     "artists": "KIRARA, gongwon",
      "album": "Recovering",
-     "image": "https://i.scdn.co/image/ab67616d00001e025e76253014da991392d000c7"
+     "artists": "KIRARA, gongwon",
+     "image": "https://i.scdn.co/image/ab67616d00001e025e76253014da991392d000c7",
+     "name": "Recovering 2"
     },
     {
      "id": "1D7A7DCIGc5FOecwhvdpKl",
@@ -164,10 +164,10 @@
     {
      "id": "6ZRzcyx079LfWFFtBUaGLp",
      "plays": 9,
-     "name": "the green planet (Feat. J-Tong)",
-     "artists": "northfacegawd, J-Tong",
      "album": "the green planet (Feat. J-Tong)",
-     "image": "https://i.scdn.co/image/ab67616d00001e0210c7c5043c7060630c688e84"
+     "artists": "northfacegawd, J-Tong",
+     "image": "https://i.scdn.co/image/ab67616d00001e0210c7c5043c7060630c688e84",
+     "name": "the green planet (Feat. J-Tong)"
     }
    ]
   },
@@ -209,10 +209,10 @@
     {
      "id": "41d2WjuL0ikRKVjxmL7ZFz",
      "plays": 12,
-     "album": "'PUREFLOW', Pt. 1",
+     "name": "BOOMPALA",
      "artists": "LE SSERAFIM",
-     "image": "https://i.scdn.co/image/ab67616d00001e023fba33983638fcf9704c965d",
-     "name": "BOOMPALA"
+     "album": "'PUREFLOW', Pt. 1",
+     "image": "https://i.scdn.co/image/ab67616d00001e023fba33983638fcf9704c965d"
     },
     {
      "id": "3OEhcaHabVo4Oc2fdMb6DO",
@@ -488,10 +488,10 @@
     {
      "id": "5XhwjFeptj9D52SW4tKN8u",
      "plays": 8,
-     "name": "REVIVER",
-     "artists": "MY FIRST STORY",
      "album": "THE PREMIUM SYMPHONY",
-     "image": "https://i.scdn.co/image/ab67616d00001e0286495ff75899baf0a30e4bfa"
+     "artists": "MY FIRST STORY",
+     "image": "https://i.scdn.co/image/ab67616d00001e0286495ff75899baf0a30e4bfa",
+     "name": "REVIVER"
     },
     {
      "id": "1WsNJUSlzdWlmVple6k3u5",
@@ -573,10 +573,10 @@
     {
      "id": "12mcwm60QZRzTOCPv40AT8",
      "plays": 17,
-     "album": "pullup to busan 4 morE hypEr summEr it’s gonna bE a fuckin moviE",
+     "name": "CAN I SIP 담배",
      "artists": "Effie",
-     "image": "https://i.scdn.co/image/ab67616d00001e02cfad5ae090f3f075c103f718",
-     "name": "CAN I SIP 담배"
+     "album": "pullup to busan 4 morE hypEr summEr it’s gonna bE a fuckin moviE",
+     "image": "https://i.scdn.co/image/ab67616d00001e02cfad5ae090f3f075c103f718"
     },
     {
      "id": "78KWPtzyxqY36h1Z4OcgbJ",
@@ -589,10 +589,10 @@
     {
      "id": "2WLaphS5vogH0CZOlHTxdI",
      "plays": 15,
-     "album": "MY UNNIES",
+     "name": "MY UNNIES",
      "artists": "kimj, SEBii, The Deep, Effie",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a89918a304d8a52eb924033e",
-     "name": "MY UNNIES"
+     "album": "MY UNNIES",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a89918a304d8a52eb924033e"
     }
    ]
   },
@@ -618,10 +618,10 @@
     {
      "id": "1D5L58KLBbceOynTP4DQnY",
      "plays": 37,
-     "album": "MAMIHLAPINATAPAI",
+     "name": "It's Me",
      "artists": "ILLIT",
-     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6",
-     "name": "It's Me"
+     "album": "MAMIHLAPINATAPAI",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261eea484e31bca065904f1c6"
     },
     {
      "id": "2fCwv2ppU5nTRTckomIGsd",
@@ -743,10 +743,10 @@
     {
      "id": "7rt0kEDWRg3pgTZJKuszoE",
      "plays": 17,
-     "name": "Brown Sugar",
-     "artists": "D'Angelo",
      "album": "Brown Sugar",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f6465d4b8cdd34ed4d7853e2"
+     "artists": "D'Angelo",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f6465d4b8cdd34ed4d7853e2",
+     "name": "Brown Sugar"
     },
     {
      "id": "4KmkJjHTNlr1jFY56Lyz4E",
@@ -1027,10 +1027,10 @@
     {
      "id": "579uHOz2E7JtV3YNNOwJqu",
      "plays": 45,
-     "album": "A Call from My Dream",
+     "name": "Beep-Boop, Beep-Boop",
      "artists": "Meaningful Stone",
-     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
-     "name": "Beep-Boop, Beep-Boop"
+     "album": "A Call from My Dream",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f"
     },
     {
      "id": "3x3npeZ3TOCig6xRYdo7mf",
@@ -1120,10 +1120,10 @@
     {
      "id": "579uHOz2E7JtV3YNNOwJqu",
      "plays": 4,
-     "album": "A Call from My Dream",
+     "name": "Beep-Boop, Beep-Boop",
      "artists": "Meaningful Stone",
-     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f",
-     "name": "Beep-Boop, Beep-Boop"
+     "album": "A Call from My Dream",
+     "image": "https://i.scdn.co/image/ab67616d00001e0279100ef7a1974071e1cb550f"
     },
     {
      "id": "68kMQi5l1B8o9N1p9Y5dVo",
